@@ -1,0 +1,40 @@
+                                                                                
+ADS NASTRAN VERSION 20.2.0.23   18:58  04/15/26                                 
+                                                                                
+MAXIMUM TET ELEMENT ASPECT RATIO            =   1.29 ON ELEMENT 225             
+                                                                                
+MAXIMUM TET ELEMENT FACE SKEW ANGLE      =  44.06 DEGREES ON ELEMENT 27         
+                                                                                
+TOTAL MASS = 2.149018E-04                                                       
+                                                                                
+MAXIMUM STIFFNESS MATRIX DIAGONAL =  4.9504E-03  AT GRID 659 COMPONENT 1        
+MINIMUM STIFFNESS MATRIX DIAGONAL =  4.4557E-04  AT GRID 143 COMPONENT 1        
+                                                                                
+NUMBER OF NEGATIVE TERMS ON FACTOR DIAGONAL = 0                                 
+MAXIMUM MATRIX FACTOR DIAGONAL RATIO = 3.835E+03 AT GRID 683 COMPONENT 3        
+                                                                                
+FACTORED SPARSE MATRIX SIZE =         234759 WORDS        3.6 MEGABYTES         
+ADDITIONAL MEMORY ALLOCATED =         514816 WORDS        3.9 MEGABYTES         
+                                                                                
+MAXIMUM SINGLE POINT CONSTRAINT FORCE MAGNITUDE  =  7.776104E+03  AT GRID 580   
+MAXIMUM SINGLE POINT CONSTRAINT MOMENT MAGNITUDE =  0.000000E+00  AT GRID 683   
+                                                                                
+MAXIMUM DISPLACEMENT MAGNITUDE =  8.184091E+09  AT GRID 142                     
+MAXIMUM ROTATION MAGNITUDE     =  0.000000E+00  AT GRID 683                     
+                                                                                
+EPSILON       =  4.808347E-12                                                   
+TOPTTDMAXEPSILON = 5.000000E-01                                                 
+STRAIN ENERGY =  1.884189E+13                                                   
+                                                                                
+MAXIMUM TET ELEMENT PRINCIPAL STRESS =  7.422713E+02  AT ELEMENT 228            
+MAXIMUM TET ELEMENT SHEAR STRESS     =  3.714526E+02  AT ELEMENT 215            
+MAXIMUM TET ELEMENT VON MISES STRESS =  7.372065E+02  AT ELEMENT 228            
+MINIMUM TET ELEMENT PRINCIPAL STRESS = -6.029672E+02  AT ELEMENT 14             
+                                                                                
+SOLID ELEMENT RELATIVE STRESS ERROR =  8.227050E-02                             
+                                                                                
+MAXIMUM SOLID ELEMENT NORMALIZED STRESS ERROR =  8.227050E-02  AT GRID 146      
+MINIMUM SOLID ELEMENT NORMALIZED STRESS ERROR =  0.000000E+00  AT GRID 147      
+                                                                                
+TOTAL CPU TIME = 4.12 SECONDS                                                   
+WALLCLOCK TIME = 8.16 SECONDS                                                   

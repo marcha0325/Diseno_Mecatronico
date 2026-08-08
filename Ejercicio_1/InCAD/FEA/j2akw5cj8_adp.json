@@ -1,0 +1,13 @@
+{
+    "nasAnalysisType": "LINEAR STATIC",
+    "nasDofs": 12804,
+    "nasElementCount": 2496,
+    "nasEquationSolverType": "PSS",
+    "nasFreqModesCount": 0,
+    "nasLoadCaseCount": 1,
+    "nasMaterialCount": 1,
+    "nasNodeCount": 4268,
+    "nasPropertyCount": 1,
+    "nasVersion": "20.2.0.23",
+    "nasWallclockRuntime": 8.596999883651733
+}

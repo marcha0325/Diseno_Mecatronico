@@ -1,0 +1,733 @@
+
+ADS NASTRAN VERSION 20.2.0.23   18:54  04/15/26                                 
+MODEL DATABASE IDENTIFICATION NUMBER: 01E55E013792                              
+
+NUMBER OF PROCESSOR THREADS REQUESTED =    4                                    
+NUMBER OF PROCESSOR THREADS AVAILABLE =    8                                    
+NUMBER OF PROCESSOR THREADS USED      =    4                                    
+
+CONDITIONAL NUMERICAL REPRODUCIBILITY = DISABLED                                
+
+NASTRAN PROCESS PRIORITY = NORMAL                                               
+                                                                                
+                                                                                
+LICENSE STATUS                                                                  
+                                                                                
+AVAILABLE ANALYSIS SOLUTIONS = LINEAR STATIC                                    
+                               PRESTRESS STATIC                        
+                               NONLINEAR STATIC                        
+                               MODAL                                   
+                               MODAL COMPLEX EIGENVALUE                
+                               LINEAR PRESTRESS MODAL                  
+                               NONLINEAR PRESTRESS MODAL               
+                               LINEAR PRESTRESS COMPLEX EIGENVALUE     
+                               NONLINEAR PRESTRESS COMPLEX EIGENVALUE  
+                               LINEAR BUCKLING                         
+                               NONLINEAR BUCKLING                      
+                               MODAL TRANSIENT RESPONSE                
+                               DIRECT TRANSIENT RESPONSE               
+                               NONLINEAR TRANSIENT RESPONSE            
+                               LINEAR PRESTRESS TRANSIENT RESPONSE     
+                               NONLINEAR PRESTRESS TRANSIENT RESPONSE  
+                               MODAL FREQUENCY RESPONSE                
+                               DIRECT FREQUENCY RESPONSE               
+                               LINEAR PRESTRESS FREQUENCY RESPONSE     
+                               NONLINEAR PRESTRESS FREQUENCY RESPONSE  
+                               LINEAR STEADY STATE HEAT TRANSFER       
+                               NONLINEAR STEADY STATE HEAT TRANSFER    
+                               NONLINEAR TRANSIENT HEAT TRANSFER       
+                               MATRIX REDUCTION                        
+                                                                                
+REMAINING SOLUTION LICENSE TIME = 276 DAYS                                      
+                                                                                
+                                                                                
+AVAILABLE RESULTS TRANSLATORS = NORAN BINARY                                    
+                                NORAN ASCII                             
+                                PATRAN BINARY                           
+                                PATRAN ASCII                            
+                                FEMAP BINARY                            
+                                FEMAP ASCII                             
+                                NASTRAN BINARY                          
+                                                                                
+REMAINING TRANSLATOR LICENSE TIME = 276 DAYS                                    
+                                                                                
+                                                                                
+AVAILABLE ANALYSIS FEATURES = MULTIAXIAL FATIGUE                                
+                              DYNAMIC FATIGUE                         
+                              VIBRATION FATIGUE                       
+                              PROGRESSIVE PLY FAILURE                 
+                              MCT PLY FAILURE                         
+                              EDITOR OPTIMIZATION                     
+                              AMLS INTERFACE                          
+                              BOUNDARY ACOUSTIC ANALYSIS              
+                              TOPOLOGY OPTIMIZATION                   
+                              PROGRESSIVE FAILURE ANALYSIS            
+                              ADVANCED MATERIAL EXCHANGE              
+                                                                                
+REMAINING FEATURE LICENSE TIME = 276 DAYS                                       
+                                                                                
+                                                                                
+MAXIMUM MODEL SIZE = NO LIMITS                                                  
+                                                                                
+
+VIRTUAL MEMORY =  1360208384 WORDS     10377.6 MEGABYTES                        
+REAL MEMORY    =   166413312 WORDS      1269.6 MEGABYTES                        
+
+DRIVE D: DISK SPACE =    25683695616 WORDS    195951.0 MEGABYTES                
+DRIVE C: DISK SPACE =     5408957440 WORDS     41267.1 MEGABYTES                
+
+GENERATING DATABASE:  7rzue1m0t.NDB                                             
+
+12 CASE CONTROL COMMANDS WERE RECOGNIZED OF A TOTAL OF 12 READ IN               
+
+30468 BULK DATA ENTRIES WERE RECOGNIZED OF A TOTAL OF 30468 READ IN             
+                                                                                
+MODEL DATABASE SIZE                                                             
+                                                                                
+SUBCASES                     =        1                                         
+GRID POINTS                  =     9560                                         
+ELEMENTS                     =     5533                                         
+ELEMENT PROPERTIES           =        1                                         
+MATERIAL PROPERTIES          =        1                                         
+SINGLE POINT CONSTRAINTS     =      547                                         
+GRID POINT FORCES            =      208                                         
+SETS                         =        1                                         
+VOLUMES                      =        1                                         
+                                                                                
+
+MODULE SEQUENCE FOR SOLUTION: LINEAR STATIC                                     
+
+MODEL SIZE    =       28680 DEGREES OF FREEDOM                                  
+MATRIX SIZE   =     1179445 WORDS        9.0 MEGABYTES                          
+SEMIBANDWIDTH =         230 WORDS                                               
+
+MODEL GENERALIZED SHAPE RATIO = 6.4394E-01                                      
+
+AVAILABLE VIRTUAL MEMORY  =  1351419392 WORDS     10310.5 MEGABYTES             
+AVAILABLE PHYSICAL MEMORY =   163360768 WORDS      1246.3 MEGABYTES             
+
+DRIVE D: DISK SPACE =    25683580928 WORDS    195950.2 MEGABYTES                
+DRIVE C: DISK SPACE =     5407434752 WORDS     41255.5 MEGABYTES                
+
+WARNING G3015: TET ELEMENT 17 HAS AN INTERIOR ANGLE LESS THAN 10.0              
+
+WARNING G3015: TET ELEMENT 28 HAS AN INTERIOR ANGLE LESS THAN 10.0              
+
+WARNING G3015: TET ELEMENT 34 HAS AN INTERIOR ANGLE LESS THAN 10.0              
+
+WARNING G3015: TET ELEMENT 35 HAS AN INTERIOR ANGLE LESS THAN 10.0              
+
+WARNING G3015: TET ELEMENT 36 HAS AN INTERIOR ANGLE LESS THAN 10.0              
+
+WARNING G3015: TET ELEMENT 40 HAS AN INTERIOR ANGLE LESS THAN 10.0              
+
+WARNING G3015: TET ELEMENT 44 HAS AN INTERIOR ANGLE LESS THAN 10.0              
+
+WARNING G3015: TET ELEMENT 70 HAS AN INTERIOR ANGLE LESS THAN 10.0              
+
+ELEMENT GEOMETRY STATISTICS                                                     
+
+MAXIMUM TET ELEMENT FACE SKEW ANGLE      =  75.09 DEGREES ON ELEMENT 70         
+MAXIMUM TET ELEMENT EDGE POINT DEVIATION =   0.00 DEGREES ON ELEMENT 5533       
+MAXIMUM TET ELEMENT FACE INTERIOR ANGLE  = 147.89 DEGREES ON ELEMENT 24         
+MINIMUM TET ELEMENT FACE INTERIOR ANGLE  =   7.58 DEGREES ON ELEMENT 70         
+
+MAXIMUM TET ELEMENT ASPECT RATIO            =   3.68 ON ELEMENT 70              
+MINIMUM TET ELEMENT EDGE POINT LENGTH RATIO =   1.00 ON ELEMENT 5533            
+
+GLOBAL STIFFNESS MATRIX ASSEMBLY STATISTICS                                     
+
+SPARSE MATRIX SIZE =    1179445 WORDS        9.0 MEGABYTES                      
+MEMORY ALLOCATED   =    1769167 WORDS       13.5 MEGABYTES                      
+
+MAXIMUM GLOBAL STIFFNESS MATRIX TERM ZEROED =  9.9401E-16                       
+MINIMUM GLOBAL STIFFNESS MATRIX TERM ZEROED =  0.0000E+00                       
+REDUCTION IN GLOBAL STIFFNESS MATRIX SIZE   =  0.63 PERCENT                     
+
+ASSEMBLY TIME FOR 5533 ELEMENTS = 0.39 SECONDS                                  
+
+TOTAL MASS = 2.715902E-04                                                       
+
+MASS DISTRIBUTION BY TYPE                                                       
+
+STRUCTURAL MASS    =  2.715902E-04                                              
+NONSTRUCTURAL MASS =  0.000000E+00                                              
+CONCENTRATED MASS  =  0.000000E+00                                              
+OTHER MASS         =  0.000000E+00                                              
+
+CENTER OF MASS RELATIVE TO ORIGIN OF BASIC SYSTEM                               
+                                                                                
+X-COORDINATE =  6.776245E+00                                                    
+Y-COORDINATE = -7.231613E+01                                                    
+Z-COORDINATE = -6.483791E-02                                                    
+
+SOLUTION SEQUENCE FOR SUBCASE 1                                                 
+
+MAXIMUM STIFFNESS MATRIX DIAGONAL =  3.6934E-03  AT GRID 2968 COMPONENT 3       
+MINIMUM STIFFNESS MATRIX DIAGONAL =  7.8408E-05  AT GRID 965  COMPONENT 2       
+
+AVAILABLE VIRTUAL MEMORY  =  1349161984 WORDS     10293.3 MEGABYTES             
+AVAILABLE PHYSICAL MEMORY =   160427520 WORDS      1224.0 MEGABYTES             
+
+DRIVE D: DISK SPACE =    25683578880 WORDS    195950.2 MEGABYTES                
+DRIVE C: DISK SPACE =     5407386624 WORDS     41255.1 MEGABYTES                
+
+GLOBAL STIFFNESS MATRIX FACTORIZATION STATISTICS                                
+
+NUMBER OF NEGATIVE TERMS ON FACTOR DIAGONAL = 0                                 
+MAXIMUM MATRIX FACTOR DIAGONAL RATIO = 2.010E+01 AT GRID 9559 COMPONENT 2       
+
+REORDERING METHOD REQUESTED = AUTO                                              
+REORDERING METHOD USED      = VRM7                                              
+
+FACTORED SPARSE MATRIX SIZE =        8354571 WORDS      127.5 MEGABYTES         
+ADDITIONAL MEMORY ALLOCATED =       14504448 WORDS      110.7 MEGABYTES         
+
+FACTORIZATION TIME FOR 8354571 WORDS = 0.57 SECONDS                             
+
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.357506E+08  AT GRID 652                     
+MAXIMUM ROTATION MAGNITUDE     =  0.000000E+00  AT GRID 9560                    
+
+EPSILON       =  1.422618E-13                                                   
+STRAIN ENERGY =  3.655890E+11                                                   
+
+SOLUTION TIME FOR 28680 DEGREES OF FREEDOM = 0.04 SECONDS                       
+
+MAXIMUM SINGLE POINT CONSTRAINT FORCE MAGNITUDE  =  4.582971E+02  AT GRID 2475  
+MAXIMUM SINGLE POINT CONSTRAINT MOMENT MAGNITUDE =  0.000000E+00  AT GRID 9560  
+
+CALCULATING RESULTS FOR SUBCASE 1                                               
+
+CALCULATING TET ELEMENT RESULTS IN VOLUME 0 FOR SUBCASE 1                       
+
+MAXIMUM TET ELEMENT PRINCIPAL STRESS =  1.408177E+02  AT ELEMENT 4171           
+MINIMUM TET ELEMENT PRINCIPAL STRESS = -1.904485E+02  AT ELEMENT 2027           
+MAXIMUM TET ELEMENT SHEAR STRESS     =  1.001411E+02  AT ELEMENT 2027           
+MAXIMUM TET ELEMENT VON MISES STRESS =  1.974027E+02  AT ELEMENT 2027           
+
+MAXIMUM TET ELEMENT SAFETY FACTOR =  0.000000E+00  AT ELEMENT 5533              
+MINIMUM TET ELEMENT SAFETY FACTOR =  0.000000E+00  AT ELEMENT 5533              
+
+MAXIMUM SOLID ELEMENT NORMALIZED STRESS ERROR =  9.032980E-02  AT GRID 473      
+MINIMUM SOLID ELEMENT NORMALIZED STRESS ERROR =  0.000000E+00  AT GRID 988      
+
+SOLID ELEMENT RELATIVE STRESS ERROR =  9.032979E-02                             
+
+ANALYSIS DIRECTIVE DEFINITION                                                   
+                                                                                
+BUFFEREDDECKREAD = ON                                                           
+BULKDATAOUT      = OFF                                                          
+BULKDATASORT     = ON                                                           
+DATABASE         = 7rzue1m0t.NDB                                                
+DECOMPAUTOSIZE   = 50000                                                        
+DECOMPMETHOD     = PSS                                                          
+DIAGNOSTICLEVEL  = 0                                                            
+DISKSTATUS       = ON                                                           
+DYNRSLTMETHOD    = AUTO                                                         
+ELAPSEDTIME      = OFF                                                          
+EXTRACTAUTOSIZE  = 10000                                                        
+EXTRACTMETHOD    = LANCZOS                                                      
+FEMAPRSLTVECTID  = ON                                                           
+FILEBUFFERSIZE1  = 1000                                                         
+FILEBUFFERSIZE2  = 1000                                                         
+FILEBUFFERSIZE3  = 1000                                                         
+FILEBUFFERSIZE4  = 1000                                                         
+FILESIGNATURE    = E55E013792                                                   
+FILESPEC1        = C:\ProgramData\Autodesk\Nastran 2026\Temp\NDBE55E013792.TMP\ 
+FILESPEC2        = C:\ProgramData\Autodesk\Nastran 2026\Temp\NDBE55E013792.TMP\ 
+FILESPEC3        = C:\ProgramData\Autodesk\Nastran 2026\Temp\NDBE55E013792.TMP\ 
+FILESPEC4        = C:\ProgramData\Autodesk\Nastran 2026\Temp\NDBE55E013792.TMP\ 
+GPWEIGHTMETHOD   = VECTOR                                                       
+INMEMORYIO       = ON                                                           
+LEFTMARGIN       = 1                                                            
+LICENSEMANAGER   = ADLM                                                         
+LINE             = 75                                                           
+MAXRAM           = 0                                                            
+MEMORYSTATUS     = ON                                                           
+MINRAM           = 0                                                            
+MODLDATAFORMAT   = 3                                                            
+MODLDATAOUT      = ON                                                           
+MODLINITOUT      = ON                                                           
+MODLSTATUS       = DISPLAY                                                      
+NDISKS           = 1                                                            
+NFILEBUFFER1     = 1                                                            
+NFILEBUFFER2     = 1                                                            
+NFILEBUFFER3     = 1                                                            
+NFILEBUFFER4     = 1                                                            
+NPROCESSORS      = 4                                                            
+PROCESSPRIORITY  = NORMAL                                                       
+OPTIMIZESETTINGS = NONE                                                         
+OUTCONTSYMBOL    = OFF                                                          
+OUTDISPGEOMMODE  = 1                                                            
+OUTDISPSETID     = 100                                                          
+OUTLOADSETID     = 100                                                          
+OUTPAGEFORMAT    = OFF                                                          
+OUTGRIDOFFSET    = 100000                                                       
+OUTSPCSETID      = 100                                                          
+OUTSTRNSETID     = 100                                                          
+OUTSTRSSETID     = 100                                                          
+OUTTEMPSETID     = 100                                                          
+OUTZEROVECT      = OFF                                                          
+PCHFILEDBLEPRCS  = OFF                                                          
+PCHFILETYPE      = NASTRAN                                                      
+PURGE            = ON                                                           
+RAM              = 5680                                                         
+RESERVEDRAM      = 0                                                            
+RESTART          = OFF                                                          
+RSLTFILEDBLEPRCS = OFF                                                          
+RSLTFILEFORMAT   = PLATFORM                                                     
+RSLTFILEPURGE    = ON                                                           
+RSLTFILETYPE     = FEMAP BINARY                                                 
+RSLTLABEL        = 1                                                            
+RSPECDISPMETHOD  = NODAL                                                        
+RSPECVECTMETHOD  = OFF                                                          
+SECONDS          = ON                                                           
+OUTGEOMFILETYPE  = 0                                                            
+SYSTEMSTATUS     = OFF                                                          
+TOPTENGINE       = AUTO                                                         
+TOPTXPRCSMODE    = 0                                                            
+TRSLDDAMDATA     = OFF                                                          
+TRSLDFGMDATA     = OFF                                                          
+TRSLDISPDATA     = OFF                                                          
+TRSLDMIDATA      = OFF                                                          
+TRSLLOADDATA     = OFF                                                          
+TRSLMODLDATA     = OFF                                                          
+TRSLPRESDATA     = OFF                                                          
+TRSLRBSEDATA     = OFF                                                          
+TRSLSPCDATA      = OFF                                                          
+TRSLSTRNDATA     = OFF                                                          
+TRSLSTRSDATA     = OFF                                                          
+TRSLTEMPDATA     = OFF                                                          
+TRSLTOPTDATA     = OFF                                                          
+TRSLTOQEDATA     = OFF                                                          
+SHELLEGRID       = OFF                                                          
+SOLIDEGRID       = OFF                                                          
+XYPLOTCSVOUT     = OFF                                                          
+
+ANALYSIS PARAMETERS DEFINITION                                                  
+                                                                                
+ACBPRESSET       = 0                                                            
+ACBREFPRES       = 0.000000E+00                                                 
+ACBVC            = 0.000000E+00                                                 
+ADAPTLNCONTACT   = ON                                                           
+ADAPTTIMESTEP    = OFF                                                          
+ADDNLTOQUADLOAD  = OFF                                                          
+ADDPRESTRESS     = ON                                                           
+ADDPSDAFREQ      = OFF                                                          
+ALIGNEDGENODE    = OFF                                                          
+ALPHA            = 0.000000E+00                                                 
+ALTFAILINDEXFORM = OFF                                                          
+AUTOBPD          = OFF                                                          
+AUTOCORDROTATE   = ON                                                           
+AUTOFIXELEMGEOM  = ON                                                           
+AUTOFIXELEMSING  = OFF                                                          
+AUTOFIXMODLSING  = OFF                                                          
+AUTOFIXRIGIDELEM = ON                                                           
+AUTOFIXRIGIDSPC  = OFF                                                          
+AUTOFIXNLMAT     = ON                                                           
+AUTOSPC          = ON                                                           
+BARDKMETHOD      = BOTH                                                         
+BAREQVLOAD       = ON                                                           
+BETA             = 0.000000E+00                                                 
+BISECT           = ON                                                           
+BOLTPRELOADTOL   = 0.000000E+00                                                 
+BPDEFDIAG        = 0.000000E+00                                                 
+CB1              = 1.000000E+00                                                 
+CB2              = 1.000000E+00                                                 
+CK1              = 1.000000E+00                                                 
+CK2              = 1.000000E+00                                                 
+CLOSE            = 1.000000E+00                                                 
+CM1              = 1.000000E+00                                                 
+CM2              = 1.000000E+00                                                 
+COMPCONNECTOUT   = OFF                                                          
+COMPE1RSF        = DISABLE                                                      
+COMPE2RSF        = DISABLE                                                      
+COMPE3RSF        = DISABLE                                                      
+COMPG12RSF       = DISABLE                                                      
+COMPG23RSF       = DISABLE                                                      
+COMPG31RSF       = DISABLE                                                      
+COMPILSMETHOD    = COMPONENT                                                    
+COMPK1           = AUTO                                                         
+COMPK2           = AUTO                                                         
+COMPRSLTOUT      = ON                                                           
+CONTACTGEN       = DISABLE                                                      
+CONTACTTOL       = AUTO                                                         
+CONTACTSTAB      = OFF                                                          
+CONVMATRIX       = OFF                                                          
+COUPMASS         = OFF                                                          
+CP1              = 1.000000E+00                                                 
+CP2              = 1.000000E+00                                                 
+CYSYMGEN         = 0                                                            
+CYSYMGENCORD     = 0                                                            
+CYSYMTOL         = 1.000000E-10                                                 
+DATABASEACCEL    = ON                                                           
+DDAMPHASE        = 0                                                            
+DELTASTRAINEGOUT = OFF                                                          
+DESIGNCHECK      = OFF                                                          
+DFREQ            = 1.000000E-05                                                 
+DIRSTRESSTYPE    = 0                                                            
+DISPGEOMSFACT    = 1.000000E+00                                                 
+DMILABEL         =                                                              
+DMIPDIAG         = OFF                                                          
+DYNRESPEIGVOUT   = OFF                                                          
+DYNSOLACCEL      = ON                                                           
+DYNSOLDIRECTINT  = ON                                                           
+DYNSOLRELGRID    = 0                                                            
+EDGENODETOL      = AUTO                                                         
+EIGENFLEXFREQ    = 1.000000E-01                                                 
+EIGENSHIFTSFACT  = 1.000000E+04                                                 
+EIGENSOLACCEL    = ON                                                           
+ELEMGEOMCHECKS   = ON                                                           
+ELEMGEOMFATAL    = OFF                                                          
+ELEMGEOMOUT      = OFF                                                          
+ELEMRSLTCORD     = MATERIAL                                                     
+ELEMRSLTMAXTYPE  = MAXCORNER                                                    
+EMODES           = 30                                                           
+ENHCBARRSLT      = OFF                                                          
+ENHCCONTACTRSLT  = OFF                                                          
+ENHCQUADRSLT     = OFF                                                          
+EPSILONFLOAT     = 1.000000E-15                                                 
+EQVSTRESSTYPE    = 0                                                            
+FACTDIAG         = 1.000000E-10                                                 
+FACTRATIOTOL     = 1.000000E+05                                                 
+FIXNLTOQUAD      = ON                                                           
+FLOATINZERO      = 1.000000E-15                                                 
+FLOATOUTZERO     = 1.000000E-15                                                 
+FREQRESPRSLTINCR = 10                                                           
+FREQRESPRSLTOUT  = ON                                                           
+G                = 0.000000E+00                                                 
+GPSTRESS         = OFF                                                          
+GPWEIGHT         = ON                                                           
+GRDPNT           = 0                                                            
+GRIDCOLTOL       = 0.000000E+00                                                 
+GRIDTEMPASGN     = OFF                                                          
+GRIDTEMPAVE      = OFF                                                          
+HEXARTOL         = 1.000000E+02                                                 
+HEXENODE         = OFF                                                          
+HEXFACEMAXIATOL  = 1.650000E+02                                                 
+HEXFACEMAXIATOL  = 1.650000E+02                                                 
+HEXFACEMINIATOL  = 2.500000E+01                                                 
+HEXFACESKEWTOL   = 6.500000E+01                                                 
+HEXFACETAPERTOL  = 7.500000E-01                                                 
+HEXFACEWARPTOL   = 4.500000E+01                                                 
+HEXINODE         = OFF                                                          
+HEXMAXEPADTOL    = 3.000000E+01                                                 
+HEXMINEPLRTOL    = 5.000000E-01                                                 
+HEXREDORD        = ON                                                           
+HFREQ            = 1.000000E+30                                                 
+HPNLMATREDORD    = AUTO                                                         
+HPNLMATSFACT     = AUTO                                                         
+INERTIALRELIEF   = OFF                                                          
+INITSLINEKSFACT  = 1.000000E-02                                                 
+INITSTRAINSFACT  = 1.000000E+00                                                 
+INITSTRESSSFACT  = 1.000000E+00                                                 
+J4ROT            = AUTO                                                         
+KDAMP            = 1                                                            
+K6ROT            = 1.000000E+02                                                 
+KRIGIDELEM       = 1.894439E-01                                                 
+LANCZOSVECT      = OFF                                                          
+LANGLE           = GIMBAL                                                       
+LARC02TSAITOL    = 2.000000E+00                                                 
+LFREQ            = 0.000000E+00                                                 
+LGDISP           = 0                                                            
+LINEARCONTACT    = OFF                                                          
+LMODES           = 0                                                            
+LNCONTACTITERTOL = 1.000000E-02                                                 
+M6ROT            = 0.000000E+00                                                 
+MATGEN           = OFF                                                          
+MAXADJEDGE       = 100                                                          
+MAXBISECTRESTART = OFF                                                          
+MAXEIGENRESTART  = 5                                                            
+MAXELEMGEOMMSG   = 30482                                                        
+MAXIMPACTSTEP    = 0                                                            
+MAXINCREFSTRAINP = AUTO                                                         
+MAXLNCONTACTITER = -1                                                           
+MAXITERRESTART   = 0                                                            
+MAXSPARSEITER    = AUTO                                                         
+MAXSRITER        = 100                                                          
+MAXTOPTITER      = 200                                                          
+MECHSTRAIN       = OFF                                                          
+MINSPARSEITER    = 50                                                           
+MODALDATABASE    = DELETE                                                       
+MODEFSPCSTORE    = ON                                                           
+MODEPFACTOR      = ON                                                           
+MODEVAROUT       = OFF                                                          
+MODLSTAB         = OFF                                                          
+NBEAMINTNODE     = 2                                                            
+NCBMODE          = 1                                                            
+NCONTACTGEOMITER = 1                                                            
+NDAMP            = 1.000000E-02                                                 
+NITERCUPDATE     = AUTO                                                         
+NITERKSUPDATE    = 3                                                            
+NITERLCUPDATE    = 10                                                           
+NITERMUPDATE     = 3                                                            
+NITERPFUPDATE    = 1                                                            
+NITERSUPDATE     = 8                                                            
+NLAYERS          = 1                                                            
+NLCOMPPLYFAIL    = OFF                                                          
+NLINDATABASE     = DELETE                                                       
+NLINDATALOADSF   = AUTO                                                         
+NLINSOLACCEL     = 4                                                            
+NLINSOLTOL       = 2                                                            
+NLKDIAGAFACT     = 0.000000E+00                                                 
+NLKDIAGCOMP      = 123456                                                       
+NLKDIAGMINAFACT  = 0.000000E+00                                                 
+NLKDIAGSET       = 0                                                            
+NLLSSTRAINTYPE   = LOG                                                          
+NLLSSTRESSTYPE   = CAUCHY                                                       
+NLMATSFACT       = AUTO                                                         
+NLMATTABLGEN     = 0.000000E+00                                                 
+NLNPDKRESET      = OFF                                                          
+NLSUBCREINIT     = OFF                                                          
+NLTOL            = 2                                                            
+NLTOQUAD         = ON                                                           
+NLTRUESTRESS     = OFF                                                          
+NOCOMPS          = OFF                                                          
+NRBCHECKMODES    = 0                                                            
+NSLINEPSURFDIV   = 1                                                            
+NSUBINCRBISECT   = 200                                                          
+NTOPTLPSLEVEL    = 0                                                            
+NTOPTSTRESSDIV   = -1                                                           
+OPTION           = ABS                                                          
+OUTSETTOL        = 1.000000E-05                                                 
+PARTGEOMOUT      = ON                                                           
+PARTMASSOUT      = OFF                                                          
+PCGLSSDMI        = OFF                                                          
+PENTARTOL        = 1.000000E+02                                                 
+PENTEGRID        = OFF                                                          
+PENTFACEMAXIATOL = 1.650000E+02                                                 
+PENTFACEMAXIATOL = 1.650000E+02                                                 
+PENTFACEMINIATOL = 2.500000E+01                                                 
+PENTFACESKEWTOL  = 6.500000E+01                                                 
+PENTFACETAPERTOL = 7.500000E-01                                                 
+PENTFACEWARPTOL  = 4.500000E+01                                                 
+PENTMAXEPADTOL   = 3.000000E+01                                                 
+PENTMINEPLRTOL   = 5.000000E-01                                                 
+PENTREDORD       = ON                                                           
+PRGPST           = ON                                                           
+PYRARTOL         = 1.000000E+02                                                 
+PYREGRID         = OFF                                                          
+PYRFACEMAXIATOL  = 1.700000E+02                                                 
+PYRFACEMAXIATOL  = 1.700000E+02                                                 
+PYRFACEMINIATOL  = 5.000000E+00                                                 
+PYRFACESKEWTOL   = 8.000000E+01                                                 
+PYRFACETAPERTOL  = 7.500000E-01                                                 
+PYRFACEWARPTOL   = 4.500000E+01                                                 
+PYRMAXEPADTOL    = 3.000000E+01                                                 
+PYRMINEPLRTOL    = 5.000000E-01                                                 
+PYRREDORD        = ON                                                           
+QUADBNDREDORD    = ON                                                           
+QUADEQVLOAD      = OFF                                                          
+QUADINODE        = OFF                                                          
+QUADMAXEPADTOL   = 3.000000E+01                                                 
+QUADMAXIATOL     = 1.650000E+02                                                 
+QUADMEMREDORD    = ON                                                           
+QUADMINEPLRTOL   = 5.000000E-01                                                 
+QUADMINIATOL     = 2.500000E+01                                                 
+QUADRNODE        = OFF                                                          
+QUADSECT         = OFF                                                          
+QUADSKEWTOL      = 6.500000E+01                                                 
+QUADTAPERTOL     = 7.500000E-01                                                 
+QUADWARPLIMIT    = 4.500000E+01                                                 
+QUADWARPTOL      = 4.500000E+01                                                 
+RADMATRIX        = ON                                                           
+RANDRESPINVLEVEL = 1                                                            
+RANDRESPRSLTOUT  = ON                                                           
+RBCHECKLEVEL     = 0                                                            
+RBCHECKMODES     = 0                                                            
+RESEQGRID        = OFF                                                          
+RESEQGRIDMETHOD  = AUTO                                                         
+RESEQSTARTGRID   = 0                                                            
+RESVEC           = OFF                                                          
+RESVPGF          = 1.000000E-06                                                 
+RIGIDBODYMODE    = AUTO                                                         
+RIGIDELEM2ELAS   = OFF                                                          
+RIGIDELEMCORD    = AUTO                                                         
+RIGIDELEMTYPE    = RBE                                                          
+ROTINERTIA       = OFF                                                          
+RSPECTRA         = OFF                                                          
+RSLTDATABASE     = DELETE                                                       
+RSLTFILECOMP     = ON                                                           
+SCRSPEC          = OFF                                                          
+SHEARELEMTYPE    = NASTRAN                                                      
+SHELLTVSMATTYPE  = FLEXIBLE                                                     
+SIGMA            = 0.000000E+00                                                 
+SKINGEN          = DISABLE                                                      
+SLINE2RIGIDELEM  = OFF                                                          
+SLINEEDGENORMTOL = 6.000000E+01                                                 
+SLINEFACENORMTOL = 3.000000E+01                                                 
+SLINEFSLIPK      = DIAGONAL                                                     
+SLINEKAVG        = OFF                                                          
+SLINEKSFACT      = 1.000000E+00                                                 
+SLINEKSFACT2TC   = OFF                                                          
+SLINEMAXACTCORD  = 0                                                            
+SLINEMAXACTDIR   = XYZ                                                          
+SLINEMAXACTDIST  = AUTO                                                         
+SLINEMAXACTRATIO = 0.000000E+00                                                 
+SLINEMAXACTWIDTH = AUTO                                                         
+SLINEMAXDISPTOL  = 1.000000E-04                                                 
+SLINEMAXPENDIST  = AUTO                                                         
+SLINEOFFSETTOL   = AUTO                                                         
+SLINEOPENKSFACT  = 1.000000E-10                                                 
+SLINEPENTOL      = 2.000000E-01                                                 
+SLINEPNODEOPTION = BOTH                                                         
+SLINEPOSTOL      = 1.000000E-02                                                 
+SLINEPROTOL      = AUTO                                                         
+SLINEPLANEZDIR   = 3                                                            
+SLINESLIDETYPE   = DYNAMIC                                                      
+SLINESTABKSFACT  = 0.000000E+00                                                 
+SLINESTABOPTION  = 0                                                            
+SLINESTRESSLOC   = PRIMARY                                                      
+SLINEUNLOADTOL   = 1.000000E-10                                                 
+SOLIDGEN         = DISABLE                                                      
+SOLIDGENEXTDIR   = POSITIVE                                                     
+SOLIDNODENORMTOL = 6.000000E+01                                                 
+SOLUTIONERROR    = OFF                                                          
+SORTMODEMASS     = ON                                                           
+SPARSEITERMETHOD = PRIMAL                                                       
+SPARSEITERMODE   = 1                                                            
+SPARSEITERTOL    = 1.000000E-06                                                 
+SPARSEMETHOD     = SOLID                                                        
+SPCGEN           = OFF                                                          
+STIFFRATIOTOL    = 1.000000E-08                                                 
+STIFFZEROTOL     = 1.000000E-15                                                 
+STRENGTHRATIO    = OFF                                                          
+STRESSERROR      = ON                                                           
+TABS             = 0.000000E+00                                                 
+TETARTOL         = 1.000000E+02                                                 
+TEMPDEPCOMP      = OFF                                                          
+TETEGRID         = OFF                                                          
+TETFACEMAXIATOL  = 1.700000E+02                                                 
+TETFACEMAXIATOL  = 1.700000E+02                                                 
+TETFACEMINIATOL  = 1.000000E+01                                                 
+TETFACESKEWTOL   = 8.000000E+01                                                 
+TETINODE         = OFF                                                          
+TETMAXEPADTOL    = 3.000000E+01                                                 
+TETMINEPLRTOL    = 5.000000E-01                                                 
+TETREDORD        = ON                                                           
+TOPTACITERSOLTOL = 1.000000E-04                                                 
+TOPTACTHRESHOLD  = -1.000000E+00                                                
+TOPTALMMETHOD    = 1                                                            
+TOPTALMSPSFACT   = 5.000000E-01                                                 
+TOPTBTHRESHOLD   = 5.000000E-01                                                 
+TOPTCOMPINDEX    = 1.000000E+10                                                 
+TOPTDATABASE     = DELETE                                                       
+TOPTDEPXITER     = AUTO                                                         
+TOPTDESIGNCONSTR = 1.000000E+10                                                 
+TOPTDESIGNMODE   = ACCURACY                                                     
+TOPTDESIGNREGION = 1                                                            
+TOPTDESIGNTOL    = -1.000000E+00                                                
+TOPTDTHRESHOLD   = 1.000000E-03                                                 
+TOPTELEMEXTTOL   = 1.000000E-02                                                 
+TOPTELEMSYMTOL   = 1.000000E-02                                                 
+TOPTGEN          = DISABLE                                                      
+TOPTGLBDMETHOD   = 3                                                            
+TOPTGLBSMETHOD   = 3                                                            
+TOPTITERSOLMODE  = AUTO                                                         
+TOPTITERTOL      = -1.000000E+00                                                
+TOPTMANCONSTR    = DISABLE                                                      
+TOPTMANCORD      = 0                                                            
+TOPTMANDIR       = XY                                                           
+TOPTMAXACTDIST   = 0.000000E+00                                                 
+TOPTMAXALPHA     = AUTO                                                         
+TOPTMAXBETA      = AUTO                                                         
+TOPTMAXDELTAOBJ  = -1.000000E+00                                                
+TOPTMAXGRAYSCALE = -1.000000E+00                                                
+TOPTMAXPNORMEXP  = 0.000000E+00                                                 
+TOPTMINADJVF     = 5.000000E-02                                                 
+TOPTMINESHLTHK   = 0.000000E+00                                                 
+TOPTSOLACCEL     = OFF                                                          
+TOPTSTRESSTOL    = 4.000000E-03                                                 
+TOPTSTRESSTYPE   = 1                                                            
+TOPTTDMAXEPSILON = 5.000000E-01                                                 
+TRIARTOL         = 1.000000E+02                                                 
+TRIBNDEDORD      = ON                                                           
+TRIELEMTYPE      = DKT                                                          
+TRIEQVLOAD       = OFF                                                          
+TRIINODE         = OFF                                                          
+TRIMAXEPADTOL    = 3.000000E+01                                                 
+TRIMAXIATOL      = 1.700000E+02                                                 
+TRIMEMREDORD     = ON                                                           
+TRIMINEPLRTOL    = 5.000000E-01                                                 
+TRIMINIATOL      = 1.000000E+01                                                 
+TRIRNODE         = OFF                                                          
+TRISKEWTOL       = 6.500000E+01                                                 
+TSAI2LARC02      = ON                                                           
+TSAI2MCT         = OFF                                                          
+TSAI2MCTBVF      = AUTO                                                         
+TSAI2MCTFVF      = AUTO                                                         
+UNITS            = MM---                                                        
+UNRESEQGRID      = ON                                                           
+VFM2ACB          = OFF                                                          
+VFMADDMETHOD     = ASSEMBLY                                                     
+VFMINTERACTTOL   = 1.000000E-10                                                 
+VFMNORMTOL       = 3.000000E+01                                                 
+VOXELMESH        = OFF                                                          
+USAWETSURFACE    = 0                                                            
+W3               = 0.000000E+00                                                 
+W4               = 0.000000E+00                                                 
+WARNING          = ON                                                           
+WTMASS           = 1.000000E+00                                                 
+XDAMP            = ON                                                           
+ZERONPDELEMMASS  = OFF                                                          
+ZONADATAOUT      = OFF                                                          
+
+DATABASE STORAGE STATISTICS                                                     
+
+DIRECT ACCESS STORAGE METHOD                                                    
+                                                                                
+MODEL TRANSLATION DATA        = MEMORY                                          
+GRID POINT COORDINATE DATA    = MEMORY                                          
+ELEMENT DIRECTION COSINE DATA = MEMORY                                          
+ELEMENT STIFFNESS DATA        = DISK                                            
+ELEMENT MASS DATA             = DISK                                            
+GRID POINT LOAD DATA          = DISK                                            
+ELEMENT LOAD DATA             = MEMORY                                          
+ELEMENT RESULTS DATA          = MEMORY                                          
+NEUTRAL RESULTS DATA          = MEMORY                                          
+
+DIRECT ACCESS STORAGE SPACE REQUIRED                                            
+                                                                                
+MODEL TRANSLATION DATA        =     609640 WORDS       4.7 MEGABYTES            
+GRID POINT COORDINATE DATA    =      28680 WORDS       0.2 MEGABYTES            
+ELEMENT DIRECTION COSINE DATA =      66396 WORDS       0.5 MEGABYTES            
+ELEMENT STIFFNESS DATA        =          0 WORDS       0.0 MEGABYTES            
+ELEMENT MASS DATA             =          0 WORDS       0.0 MEGABYTES            
+GRID POINT LOAD DATA          =     420640 WORDS       3.2 MEGABYTES            
+ELEMENT LOAD DATA             =     248985 WORDS       1.9 MEGABYTES            
+ELEMENT RESULTS DATA          =     331980 WORDS       2.5 MEGABYTES            
+OUTPUT SET DATA               =          1 WORDS       0.0 MEGABYTES            
+NEUTRAL RESULTS DATA          =    1931120 WORDS      14.7 MEGABYTES            
+                                                                                
+TOTAL                         =       3637 WORDS      27.8 MEGABYTES            
+
+SEQUENTIAL ACCESS STORAGE SPACE REQUIRED                                        
+                                                                                
+GRID POINT RESULTS                       =       3738 WORDS       0.0 MEGABYTES 
+GRID POINT DISPLACEMENT VECTOR           =      33492 WORDS       0.3 MEGABYTES 
+ELEMENT RESULTS                          =     893423 WORDS       6.8 MEGABYTES 
+GRID POINT FORCE VECTOR                  =       2220 WORDS       0.0 MEGABYTES 
+MODEL DATABASE                           =     330170 WORDS       2.5 MEGABYTES 
+[M] ELEMENT MASS/DIFFERENTIAL            =     345812 WORDS       2.6 MEGABYTES 
+[A] GLOBAL STIFFNESS                     =    1608250 WORDS      12.3 MEGABYTES 
+[V] GLOBAL VECTOR/DMI                    =     114720 WORDS       0.9 MEGABYTES 
+EIGENVALUE/INITIAL STIFFNESS DATA        =     229440 WORDS       1.8 MEGABYTES 
+MPC EQUATION                             =          0 WORDS       0.0 MEGABYTES 
+SPARSE SOLVER                            =    1488768 WORDS      11.4 MEGABYTES 
+                                                                                
+TOTAL                                    =       5050 WORDS      38.5 MEGABYTES 
+
+WARNING AND ERROR MESSAGE SUMMARY                                               
+                                                                                
+WARNING G3015: - ELEMENT - HAS AN INTERIOR ANGLE LESS THAN -                (8) 
+                                                                                
+
+MODEL ANALYSIS TIME SUMMARY                                                     
+                                                                                
+TOTAL CPU TIME = 7.62 SECONDS                                                   
+WALLCLOCK TIME = 9.91 SECONDS                                                   
+
+EXECUTION TERMINATED NORMALLY                                                   
+                                                                                
+TOTAL WARNINGS     = 8                                                          
+TOTAL FATAL ERRORS = 0                                                          

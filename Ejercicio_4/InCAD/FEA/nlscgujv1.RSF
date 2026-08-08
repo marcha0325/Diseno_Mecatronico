@@ -1,0 +1,34 @@
+                                                                                
+ADS NASTRAN VERSION 20.2.0.23   18:48  04/15/26                                 
+                                                                                
+MAXIMUM TET ELEMENT ASPECT RATIO            =  19.21 ON ELEMENT 17209           
+                                                                                
+MAXIMUM TET ELEMENT FACE SKEW ANGLE      =  86.68 DEGREES ON ELEMENT 18057      
+                                                                                
+TOTAL MASS = 1.337939E+01                                                       
+                                                                                
+MAXIMUM STIFFNESS MATRIX DIAGONAL =  4.2522E+08  AT GRID 33646 COMPONENT 2      
+MINIMUM STIFFNESS MATRIX DIAGONAL =  1.7139E+05  AT GRID 9720  COMPONENT 1      
+                                                                                
+MAXIMUM SINGLE POINT CONSTRAINT FORCE MAGNITUDE  =  2.169184E+02  AT GRID 28806 
+MAXIMUM SINGLE POINT CONSTRAINT MOMENT MAGNITUDE =  0.000000E+00  AT GRID 67642 
+                                                                                
+MAXIMUM DISPLACEMENT MAGNITUDE =  2.235503E-03  AT GRID 6429                    
+MAXIMUM ROTATION MAGNITUDE     =  0.000000E+00  AT GRID 67642                   
+                                                                                
+EPSILON       =  3.546223E-09                                                   
+TOPTTDMAXEPSILON = 5.000000E-01                                                 
+STRAIN ENERGY =  1.662370E+00                                                   
+                                                                                
+MAXIMUM TET ELEMENT PRINCIPAL STRESS =  1.386333E+02  AT ELEMENT 8514           
+MAXIMUM TET ELEMENT SHEAR STRESS     =  6.298337E+01  AT ELEMENT 35713          
+MAXIMUM TET ELEMENT VON MISES STRESS =  1.195100E+02  AT ELEMENT 35713          
+MINIMUM TET ELEMENT PRINCIPAL STRESS = -1.238550E+02  AT ELEMENT 34751          
+                                                                                
+SOLID ELEMENT RELATIVE STRESS ERROR =  6.198703E-02                             
+                                                                                
+MAXIMUM SOLID ELEMENT NORMALIZED STRESS ERROR =  6.198703E-02  AT GRID 6589     
+MINIMUM SOLID ELEMENT NORMALIZED STRESS ERROR =  1.770095E-05  AT GRID 7449     
+                                                                                
+TOTAL CPU TIME = 23.80 SECONDS                                                  
+WALLCLOCK TIME = 87.90 SECONDS                                                  

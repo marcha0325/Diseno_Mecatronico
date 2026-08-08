@@ -1,0 +1,94 @@
+{
+    "diagnostics": {
+        "fileInfo": [
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\GM18G66G015564.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\IOXGG66G015564.TMP",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\ML13G66G015564.NDB",
+                "fileSize": 63040
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\IOXHG66G015564.TMP",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\LICENSE.LOG",
+                "fileSize": 498
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\ML12G66G015564.NDB",
+                "fileSize": 235920
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\ML09G66G015564.NDB",
+                "fileSize": 3604034
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\ML11G66G015564.NDB",
+                "fileSize": 47184
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\ML14G66G015564.NDB",
+                "fileSize": 151296
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\ML15G66G015564.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\ML16G66G015564.NDB",
+                "fileSize": 75648
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\ML17G66G015564.NDB",
+                "fileSize": 39324
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\pardiso_ooc.cfg",
+                "fileSize": 168
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\RS28G66G015564.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\RS29G66G015564.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\RS30G66G015564.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\SL23G66G015564.NDB",
+                "fileSize": 1127268
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\SL25G66G015564.NDB",
+                "fileSize": 47184
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\SL27G66G015564.NDB",
+                "fileSize": 0
+            }
+        ],
+        "fileSpecPath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBG66G015564.TMP\\",
+        "ioErrors": []
+    },
+    "errors": {
+        "count": 0,
+        "data": []
+    },
+    "nastranVersion": "20.2.0.23",
+    "schemaVersion": "1.0.1",
+    "warnings": {
+        "count": 0,
+        "data": []
+    }
+}

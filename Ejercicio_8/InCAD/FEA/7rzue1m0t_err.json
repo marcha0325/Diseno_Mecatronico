@@ -1,0 +1,175 @@
+{
+    "diagnostics": {
+        "fileInfo": [
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\RS28E55E013792.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\IOXHE55E013792.TMP",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\GM18E55E013792.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\SL27E55E013792.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\IOXGE55E013792.TMP",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\ML13E55E013792.NDB",
+                "fileSize": 442640
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\LICENSE.LOG",
+                "fileSize": 498
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\ML12E55E013792.NDB",
+                "fileSize": 1529600
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\ML09E55E013792.NDB",
+                "fileSize": 3604034
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\ML11E55E013792.NDB",
+                "fileSize": 229440
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\ML14E55E013792.NDB",
+                "fileSize": 1062336
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\ML15E55E013792.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\ML16E55E013792.NDB",
+                "fileSize": 531168
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\ML17E55E013792.NDB",
+                "fileSize": 191204
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\pardiso_ooc.cfg",
+                "fileSize": 168
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\RS29E55E013792.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\RS30E55E013792.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\SL23E55E013792.NDB",
+                "fileSize": 4717788
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\SL25E55E013792.NDB",
+                "fileSize": 229440
+            }
+        ],
+        "fileSpecPath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDBE55E013792.TMP\\",
+        "ioErrors": []
+    },
+    "errors": {
+        "count": 0,
+        "data": []
+    },
+    "nastranVersion": "20.2.0.23",
+    "schemaVersion": "1.0.1",
+    "warnings": {
+        "count": 1,
+        "data": [
+            {
+                "code": "G3015",
+                "count": 8,
+                "entityType": "Element",
+                "info": [
+                    {
+                        "entityID": 17,
+                        "location": [
+                            -7.97984229328,
+                            -8.33646285282,
+                            -26.2632105314
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 17 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 28,
+                        "location": [
+                            -12.4256195868,
+                            -2.91376325971,
+                            -24.093104446
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 28 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 34,
+                        "location": [
+                            -2.97482322021,
+                            -7.17597231755,
+                            24.83526899739
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 34 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 35,
+                        "location": [
+                            -16.0000002384,
+                            -5.04630515499,
+                            24.48526428928
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 35 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 36,
+                        "location": [
+                            -16.0000002384,
+                            -5.04630515499,
+                            24.48526428928
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 36 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 40,
+                        "location": [
+                            -7.97984229328,
+                            -8.33646285282,
+                            -26.2632105314
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 40 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 44,
+                        "location": [
+                            -16.0000002384,
+                            -5.02101371392,
+                            -24.490464354
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 44 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 70,
+                        "location": [
+                            -8.0000001192,
+                            0.0,
+                            25.0
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 70 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    }
+                ],
+                "type": "Warning"
+            }
+        ]
+    }
+}

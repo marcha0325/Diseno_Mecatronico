@@ -1,0 +1,4441 @@
+{
+    "diagnostics": {
+        "fileInfo": [
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\LICENSE.LOG",
+                "fileSize": 498
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\GM183653003080.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\SL233653003080.NDB",
+                "fileSize": 6198948
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\IOXG3653003080.TMP",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\ML133653003080.NDB",
+                "fileSize": 611920
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\IOXH3653003080.TMP",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\ML123653003080.NDB",
+                "fileSize": 1499520
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\ML093653003080.NDB",
+                "fileSize": 3604034
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\ML113653003080.NDB",
+                "fileSize": 299904
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\ML143653003080.NDB",
+                "fileSize": 1468608
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\ML153653003080.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\ML163653003080.NDB",
+                "fileSize": 734304
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\ML173653003080.NDB",
+                "fileSize": 249924
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\pardiso_ooc.cfg",
+                "fileSize": 168
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\RS283653003080.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\RS293653003080.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\RS303653003080.NDB",
+                "fileSize": 0
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\SL253653003080.NDB",
+                "fileSize": 299904
+            },
+            {
+                "filePath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\SL273653003080.NDB",
+                "fileSize": 0
+            }
+        ],
+        "fileSpecPath": "C:\\ProgramData\\Autodesk\\Nastran 2026\\Temp\\NDB3653003080.TMP\\",
+        "ioErrors": []
+    },
+    "errors": {
+        "count": 0,
+        "data": []
+    },
+    "nastranVersion": "20.2.0.23",
+    "schemaVersion": "1.0.1",
+    "warnings": {
+        "count": 1,
+        "data": [
+            {
+                "code": "G3015",
+                "count": 482,
+                "entityType": "Element",
+                "info": [
+                    {
+                        "entityID": 2,
+                        "location": [
+                            115.5,
+                            -22.7812902904,
+                            25.23892167294
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 8,
+                        "location": [
+                            66.0,
+                            2.233074893887,
+                            14.32674909159
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 8 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 31,
+                        "location": [
+                            76.99999999999,
+                            2.2574041934,
+                            20.37509227245
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 31 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 59,
+                        "location": [
+                            98.5,
+                            -33.5271793531,
+                            5.649637260925
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 59 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 66,
+                        "location": [
+                            113.4502816603,
+                            2.382106555778,
+                            -32.1256985606
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 66 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 67,
+                        "location": [
+                            113.4502816603,
+                            2.382106555778,
+                            -32.1256985606
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 67 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 79,
+                        "location": [
+                            77.49999999999,
+                            -1.12526910774,
+                            20.96963636662
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 79 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 94,
+                        "location": [
+                            46.0,
+                            -4.43374166034,
+                            -8.40135947874
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 94 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 95,
+                        "location": [
+                            46.0,
+                            -4.43374166034,
+                            -8.40135947874
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 95 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 109,
+                        "location": [
+                            114.5068569082,
+                            -1.84348332738,
+                            -31.4697473336
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 109 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 141,
+                        "location": [
+                            78.72171391015,
+                            10.35753621661,
+                            -17.3781196008
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 141 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 171,
+                        "location": [
+                            97.99999999999,
+                            26.97502088285,
+                            -19.864346073
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 171 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 180,
+                        "location": [
+                            31.11627804703,
+                            -0.868141658545,
+                            8.603811002232
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 180 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 193,
+                        "location": [
+                            32.0,
+                            8.0,
+                            1.46957615897e-15
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 193 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 194,
+                        "location": [
+                            32.0,
+                            8.0,
+                            1.46957615897e-15
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 194 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 204,
+                        "location": [
+                            78.38850960011,
+                            0.5691848310508,
+                            18.84639131838
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 204 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 215,
+                        "location": [
+                            98.5,
+                            -24.4396885486,
+                            -23.6366765145
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 215 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 218,
+                        "location": [
+                            46.8750845093,
+                            -2.15711144924,
+                            -8.48566729267
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 218 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 226,
+                        "location": [
+                            2.187464844197,
+                            -6.75579078413,
+                            4.623519038429
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 226 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 242,
+                        "location": [
+                            78.78742935443,
+                            -14.3942694044,
+                            -13.6584987719
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 242 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 261,
+                        "location": [
+                            66.0,
+                            5.429699381345,
+                            13.44474260664
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 261 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 323,
+                        "location": [
+                            46.0,
+                            4.417427610323,
+                            -8.40994693541
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 323 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 333,
+                        "location": [
+                            115.4999999999,
+                            32.47803312918,
+                            10.05825786529
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 333 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 334,
+                        "location": [
+                            115.4999999999,
+                            32.47803312918,
+                            10.05825786529
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 334 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 387,
+                        "location": [
+                            113.7501568626,
+                            -7.18187063128,
+                            30.53677827113
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 387 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 397,
+                        "location": [
+                            99.21153069577,
+                            -31.213783195,
+                            -5.37850827046
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 397 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 404,
+                        "location": [
+                            114.9499622816,
+                            30.26876900587,
+                            -12.8104302859
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 404 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 414,
+                        "location": [
+                            97.99999999999,
+                            -28.2376673099,
+                            18.02446235144
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 414 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 421,
+                        "location": [
+                            66.49999999999,
+                            9.446384497127,
+                            11.65176138548
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 421 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 422,
+                        "location": [
+                            66.49999999999,
+                            9.446384497127,
+                            11.65176138548
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 422 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 513,
+                        "location": [
+                            113.4978838578,
+                            -21.9082868482,
+                            -24.3505045124
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 513 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 514,
+                        "location": [
+                            113.4978838578,
+                            -21.9082868482,
+                            -24.3505045124
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 514 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 524,
+                        "location": [
+                            67.09161837055,
+                            -11.0754959306,
+                            8.396287261765
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 524 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 535,
+                        "location": [
+                            176.0,
+                            -12.4097046193,
+                            -1.4967946197
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 535 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 546,
+                        "location": [
+                            76.99999999999,
+                            -13.253181013,
+                            15.63948389562
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 546 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 547,
+                        "location": [
+                            76.99999999999,
+                            -13.253181013,
+                            15.63948389562
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 547 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 550,
+                        "location": [
+                            46.79458515172,
+                            2.462573614543,
+                            -8.35979785756
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 550 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 563,
+                        "location": [
+                            31.2038806341,
+                            -5.32719450337,
+                            7.272326022269
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 563 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 636,
+                        "location": [
+                            173.5988599028,
+                            8.511818723312,
+                            7.991771925897
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 636 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 661,
+                        "location": [
+                            98.0,
+                            -31.9966983734,
+                            9.922333449137
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 661 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 662,
+                        "location": [
+                            98.0,
+                            -31.9966983734,
+                            9.922333449137
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 662 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 713,
+                        "location": [
+                            80.12107690408,
+                            -16.7119954889,
+                            7.250662248465
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 713 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 717,
+                        "location": [
+                            32.0,
+                            5.552328143514,
+                            -7.70795003125
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 717 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 731,
+                        "location": [
+                            115.9999999999,
+                            -32.5974724165,
+                            -7.72305535269
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 731 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 733,
+                        "location": [
+                            115.9999999999,
+                            -32.5974724165,
+                            -7.72305535269
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 733 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 742,
+                        "location": [
+                            115.4999999999,
+                            -24.4732014044,
+                            -23.6019736498
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 742 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 773,
+                        "location": [
+                            113.3160672322,
+                            30.35870212614,
+                            -4.12745836351
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 773 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 775,
+                        "location": [
+                            113.3160672322,
+                            30.35870212614,
+                            -4.12745836351
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 775 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 820,
+                        "location": [
+                            78.08848825368,
+                            13.09331337262,
+                            -15.0473121141
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 820 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 870,
+                        "location": [
+                            31.5,
+                            -7.10177817005,
+                            7.039611736768
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 870 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 871,
+                        "location": [
+                            31.5,
+                            -7.10177817005,
+                            7.039611736768
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 871 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 879,
+                        "location": [
+                            67.34082678465,
+                            -1.373773497,
+                            -13.7251497723
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 879 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 888,
+                        "location": [
+                            115.9999999999,
+                            -32.5974724165,
+                            -7.72305535269
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 888 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 892,
+                        "location": [
+                            80.23202133155,
+                            -17.5078027712,
+                            -5.14130005351
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 892 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 893,
+                        "location": [
+                            80.23202133155,
+                            -17.5078027712,
+                            -5.14130005351
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 893 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 905,
+                        "location": [
+                            172.7892271422,
+                            -9.33505773124,
+                            3.015360970643
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 905 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 907,
+                        "location": [
+                            172.7892271422,
+                            -9.33505773124,
+                            3.015360970643
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 907 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 908,
+                        "location": [
+                            172.7892271422,
+                            -9.33505773124,
+                            3.015360970643
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 908 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 929,
+                        "location": [
+                            68.6646115329,
+                            4.466665793234,
+                            10.48545943988
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 929 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 945,
+                        "location": [
+                            113.0379773163,
+                            -30.4530216514,
+                            0.2273022162756
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 945 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 949,
+                        "location": [
+                            113.0379773163,
+                            -30.4530216514,
+                            0.2273022162756
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 949 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 954,
+                        "location": [
+                            97.99999999999,
+                            20.77153824329,
+                            -26.2827622543
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 954 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 955,
+                        "location": [
+                            97.99999999999,
+                            20.77153824329,
+                            -26.2827622543
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 955 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 976,
+                        "location": [
+                            66.49999999999,
+                            -5.63680678458,
+                            13.90028197242
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 976 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 977,
+                        "location": [
+                            66.49999999999,
+                            -5.63680678458,
+                            13.90028197242
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 977 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 980,
+                        "location": [
+                            66.49999999999,
+                            -5.63680678458,
+                            13.90028197242
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 980 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 985,
+                        "location": [
+                            98.5,
+                            22.79710475617,
+                            25.22463767959
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 985 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 986,
+                        "location": [
+                            98.5,
+                            22.79710475617,
+                            25.22463767959
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 986 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 987,
+                        "location": [
+                            98.5,
+                            22.79710475617,
+                            25.22463767959
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 987 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 991,
+                        "location": [
+                            114.5691768454,
+                            8.482031960677,
+                            31.62500081892
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 991 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 992,
+                        "location": [
+                            114.5691768454,
+                            8.482031960677,
+                            31.62500081892
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 992 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 995,
+                        "location": [
+                            98.5,
+                            -24.4396885486,
+                            -23.6366765145
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 995 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 996,
+                        "location": [
+                            98.5,
+                            -24.4396885486,
+                            -23.6366765145
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 996 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1002,
+                        "location": [
+                            46.5,
+                            7.228306461634,
+                            6.909624574719
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1002 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1003,
+                        "location": [
+                            46.5,
+                            7.228306461634,
+                            6.909624574719
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1003 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1006,
+                        "location": [
+                            115.4999999999,
+                            -33.5198461879,
+                            5.692982276007
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1006 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1007,
+                        "location": [
+                            115.4999999999,
+                            -33.5198461879,
+                            5.692982276007
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1007 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1008,
+                        "location": [
+                            115.4999999999,
+                            -33.5198461879,
+                            5.692982276007
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1008 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1017,
+                        "location": [
+                            98.5,
+                            -27.3709563371,
+                            -20.1698946127
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1017 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1018,
+                        "location": [
+                            98.5,
+                            -27.3709563371,
+                            -20.1698946127
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1018 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1019,
+                        "location": [
+                            115.5,
+                            -22.7812902904,
+                            25.23892167294
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1019 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1020,
+                        "location": [
+                            115.5,
+                            -22.7812902904,
+                            25.23892167294
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1020 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1028,
+                        "location": [
+                            114.2640013409,
+                            28.58322451248,
+                            15.74831485593
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1028 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1029,
+                        "location": [
+                            114.2640013409,
+                            28.58322451248,
+                            15.74831485593
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1029 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1030,
+                        "location": [
+                            114.2640013409,
+                            28.58322451248,
+                            15.74831485593
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1030 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1033,
+                        "location": [
+                            66.49999999999,
+                            8.665039102321,
+                            -12.2437218412
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1033 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1034,
+                        "location": [
+                            66.49999999999,
+                            8.665039102321,
+                            -12.2437218412
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1034 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1035,
+                        "location": [
+                            66.49999999999,
+                            8.665039102321,
+                            -12.2437218412
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1035 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1038,
+                        "location": [
+                            97.99999999999,
+                            28.2301598127,
+                            18.03622290717
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1038 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1042,
+                        "location": [
+                            46.87022997971,
+                            -8.18494318156,
+                            -3.16792550427
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1042 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1043,
+                        "location": [
+                            46.87022997971,
+                            -8.18494318156,
+                            -3.16792550427
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1043 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1048,
+                        "location": [
+                            0.4999999999999,
+                            -2.57476305058,
+                            -9.66241020038
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1048 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1054,
+                        "location": [
+                            0.4999999999999,
+                            -2.57476305058,
+                            -9.66241020038
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1054 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1055,
+                        "location": [
+                            101.0541827946,
+                            -29.6751298331,
+                            11.18343411559
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1055 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1059,
+                        "location": [
+                            97.99999999999,
+                            31.99182699823,
+                            9.938026294198
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1059 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1060,
+                        "location": [
+                            97.99999999999,
+                            31.99182699823,
+                            9.938026294198
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1060 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1065,
+                        "location": [
+                            67.78247427058,
+                            -10.8936675158,
+                            -6.95941679578
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1065 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1069,
+                        "location": [
+                            67.78247427058,
+                            -10.8936675158,
+                            -6.95941679578
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1069 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1070,
+                        "location": [
+                            115.9999999999,
+                            24.07694266958,
+                            -23.2925301919
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1070 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1071,
+                        "location": [
+                            115.9999999999,
+                            24.07694266958,
+                            -23.2925301919
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1071 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1073,
+                        "location": [
+                            115.4999999999,
+                            -15.3081878106,
+                            30.35867972177
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1073 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1075,
+                        "location": [
+                            115.4999999999,
+                            -15.3081878106,
+                            30.35867972177
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1075 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1077,
+                        "location": [
+                            115.4999999999,
+                            -15.3081878106,
+                            30.35867972177
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1077 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1078,
+                        "location": [
+                            1.511195450011,
+                            3.965806490347,
+                            -6.92703547722
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1078 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1080,
+                        "location": [
+                            1.511195450011,
+                            3.965806490347,
+                            -6.92703547722
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1080 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1083,
+                        "location": [
+                            115.9999999999,
+                            29.37395933481,
+                            -16.1064853521
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1083 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1084,
+                        "location": [
+                            115.9999999999,
+                            29.37395933481,
+                            -16.1064853521
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1084 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1091,
+                        "location": [
+                            99.66465325486,
+                            -0.00421230168442,
+                            31.86992181637
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1091 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1092,
+                        "location": [
+                            99.66465325486,
+                            -0.00421230168442,
+                            31.86992181637
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1092 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1097,
+                        "location": [
+                            46.79458515172,
+                            2.462573614543,
+                            -8.35979785756
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1097 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1101,
+                        "location": [
+                            114.6498521199,
+                            15.34150615562,
+                            -28.7636675501
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1101 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1103,
+                        "location": [
+                            114.6498521199,
+                            15.34150615562,
+                            -28.7636675501
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1103 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1104,
+                        "location": [
+                            77.49999999999,
+                            -8.98975567867,
+                            -18.9782875082
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1104 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1106,
+                        "location": [
+                            77.49999999999,
+                            -8.98975567867,
+                            -18.9782875082
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1106 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1107,
+                        "location": [
+                            115.9999999999,
+                            -10.9625282826,
+                            31.65538598159
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1107 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1113,
+                        "location": [
+                            115.9999999999,
+                            -10.9625282826,
+                            31.65538598159
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1113 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1114,
+                        "location": [
+                            115.9999999999,
+                            -10.9625282826,
+                            31.65538598159
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1114 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1117,
+                        "location": [
+                            66.5,
+                            2.310079311804,
+                            14.82075665974
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1117 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1119,
+                        "location": [
+                            66.5,
+                            2.310079311804,
+                            14.82075665974
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1119 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1123,
+                        "location": [
+                            46.5,
+                            -6.98001030878,
+                            7.160370900427
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1123 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1127,
+                        "location": [
+                            98.5,
+                            33.07594793577,
+                            -7.87223804707
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1127 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1138,
+                        "location": [
+                            67.59645560425,
+                            12.33357305063,
+                            -5.32625937504
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1138 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1139,
+                        "location": [
+                            67.59645560425,
+                            12.33357305063,
+                            -5.32625937504
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1139 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1141,
+                        "location": [
+                            98.0,
+                            -30.3878919167,
+                            14.10038877683
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1141 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1143,
+                        "location": [
+                            98.0,
+                            -30.3878919167,
+                            14.10038877683
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1143 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1144,
+                        "location": [
+                            115.9999999999,
+                            -33.3357218674,
+                            -3.31209974741
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1144 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1145,
+                        "location": [
+                            115.9999999999,
+                            -33.3357218674,
+                            -3.31209974741
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1145 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1149,
+                        "location": [
+                            174.3264060157,
+                            7.895092541824,
+                            -8.66575540609
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1149 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1159,
+                        "location": [
+                            99.93169095975,
+                            -2.85998484773,
+                            31.54430608228
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1159 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1163,
+                        "location": [
+                            115.4999999999,
+                            28.66810728963,
+                            18.27939940672
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1163 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1164,
+                        "location": [
+                            115.4999999999,
+                            28.66810728963,
+                            18.27939940672
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1164 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1168,
+                        "location": [
+                            115.9999999999,
+                            -13.1237983082,
+                            -30.8221721761
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1168 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1169,
+                        "location": [
+                            115.9999999999,
+                            -13.1237983082,
+                            -30.8221721761
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1169 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1173,
+                        "location": [
+                            99.53181690638,
+                            12.57854972221,
+                            30.35467641533
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1173 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1174,
+                        "location": [
+                            99.53181690638,
+                            12.57854972221,
+                            30.35467641533
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1174 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1178,
+                        "location": [
+                            115.4999999999,
+                            2.298642893565,
+                            33.92215129764
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1178 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1179,
+                        "location": [
+                            115.4999999999,
+                            2.298642893565,
+                            33.92215129764
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1179 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1186,
+                        "location": [
+                            98.5,
+                            33.98049570392,
+                            1.147152717925
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1186 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1193,
+                        "location": [
+                            98.0,
+                            17.0840669428,
+                            -28.8162279746
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1193 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1201,
+                        "location": [
+                            97.99999999999,
+                            29.38320527142,
+                            -16.0896196147
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1201 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1202,
+                        "location": [
+                            97.99999999999,
+                            29.38320527142,
+                            -16.0896196147
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1202 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1203,
+                        "location": [
+                            113.6510843365,
+                            -27.9217436479,
+                            15.89813519091
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1203 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1204,
+                        "location": [
+                            113.6510843365,
+                            -27.9217436479,
+                            15.89813519091
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1204 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1207,
+                        "location": [
+                            113.6510843365,
+                            -27.9217436479,
+                            15.89813519091
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1207 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1211,
+                        "location": [
+                            80.00298048284,
+                            -10.8372239677,
+                            14.65514216345
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1211 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1214,
+                        "location": [
+                            76.99999999999,
+                            4.458214251586,
+                            -20.0091972203
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1214 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1216,
+                        "location": [
+                            76.99999999999,
+                            4.458214251586,
+                            -20.0091972203
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1216 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1219,
+                        "location": [
+                            98.0,
+                            8.858391647709,
+                            -32.3074265602
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1219 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1220,
+                        "location": [
+                            98.0,
+                            8.858391647709,
+                            -32.3074265602
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1220 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1225,
+                        "location": [
+                            98.5,
+                            -21.0726514718,
+                            -26.6820813911
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1225 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1226,
+                        "location": [
+                            98.5,
+                            -21.0726514718,
+                            -26.6820813911
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1226 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1237,
+                        "location": [
+                            76.99999999999,
+                            0.0,
+                            -20.5
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1237 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1241,
+                        "location": [
+                            0.5,
+                            8.900117302601,
+                            4.558471420104
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1241 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1245,
+                        "location": [
+                            0.5,
+                            8.900117302601,
+                            4.558471420104
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1245 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1247,
+                        "location": [
+                            46.83804367485,
+                            6.095185963475,
+                            -6.6974344083
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1247 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1253,
+                        "location": [
+                            176.0,
+                            12.20846081876,
+                            2.682792088101
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1253 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1257,
+                        "location": [
+                            115.4999999999,
+                            33.52838693816,
+                            5.642466630225
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1257 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1258,
+                        "location": [
+                            115.4999999999,
+                            33.52838693816,
+                            5.642466630225
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1258 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1266,
+                        "location": [
+                            97.99999999999,
+                            20.77153824329,
+                            -26.2827622543
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1266 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1271,
+                        "location": [
+                            113.9809485788,
+                            32.37595584888,
+                            -1.32777965838
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1271 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1272,
+                        "location": [
+                            113.9809485788,
+                            32.37595584888,
+                            -1.32777965838
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1272 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1275,
+                        "location": [
+                            113.9809485788,
+                            32.37595584888,
+                            -1.32777965838
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1275 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1276,
+                        "location": [
+                            99.53439820191,
+                            5.32751908159,
+                            31.38814686678
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1276 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1277,
+                        "location": [
+                            99.53439820191,
+                            5.32751908159,
+                            31.38814686678
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1277 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1278,
+                        "location": [
+                            99.53439820191,
+                            5.32751908159,
+                            31.38814686678
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1278 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1279,
+                        "location": [
+                            115.9999999999,
+                            -32.5974724165,
+                            -7.72305535269
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1279 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1283,
+                        "location": [
+                            115.9999999999,
+                            -32.5974724165,
+                            -7.72305535269
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1283 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1294,
+                        "location": [
+                            98.0,
+                            30.38220034494,
+                            14.11264418205
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1294 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1298,
+                        "location": [
+                            98.0,
+                            30.38220034494,
+                            14.11264418205
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1298 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1299,
+                        "location": [
+                            78.21531426051,
+                            -18.5129482118,
+                            -6.17239467965
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1299 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1300,
+                        "location": [
+                            78.21531426051,
+                            -18.5129482118,
+                            -6.17239467965
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1300 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1304,
+                        "location": [
+                            115.9999999999,
+                            -4.49290014511,
+                            -33.1972491039
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1304 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1307,
+                        "location": [
+                            115.9999999999,
+                            -4.49290014511,
+                            -33.1972491039
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1307 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1309,
+                        "location": [
+                            116.0,
+                            33.33076244884,
+                            -3.3616403278
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1309 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1312,
+                        "location": [
+                            116.0,
+                            33.33076244884,
+                            -3.3616403278
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1312 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1313,
+                        "location": [
+                            99.71579013556,
+                            23.58036340879,
+                            22.45857954434
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1313 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1317,
+                        "location": [
+                            99.71579013556,
+                            23.58036340879,
+                            22.45857954434
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1317 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1322,
+                        "location": [
+                            115.4999999999,
+                            -27.4007976868,
+                            -20.1293274257
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1322 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1325,
+                        "location": [
+                            68.26803499628,
+                            -4.54793597289,
+                            12.44950596261
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1325 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1329,
+                        "location": [
+                            115.4999999999,
+                            33.98121095137,
+                            1.125766421778
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1329 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1336,
+                        "location": [
+                            100.8571144547,
+                            -26.5484692612,
+                            18.29112699679
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1336 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1343,
+                        "location": [
+                            116.0,
+                            26.96550753959,
+                            -19.8772613135
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1343 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1344,
+                        "location": [
+                            116.0,
+                            26.96550753959,
+                            -19.8772613135
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1344 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1348,
+                        "location": [
+                            98.0,
+                            -18.96603931,
+                            27.61394024455
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1348 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1350,
+                        "location": [
+                            98.0,
+                            -18.96603931,
+                            27.61394024455
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1350 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1352,
+                        "location": [
+                            98.0,
+                            -18.96603931,
+                            27.61394024455
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1352 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1354,
+                        "location": [
+                            80.11750878288,
+                            17.07821234477,
+                            -6.27851085714
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1354 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1355,
+                        "location": [
+                            80.11750878288,
+                            17.07821234477,
+                            -6.27851085714
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1355 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1359,
+                        "location": [
+                            76.99999999999,
+                            -20.4944895695,
+                            -0.468559932359
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1359 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1360,
+                        "location": [
+                            76.99999999999,
+                            -20.4944895695,
+                            -0.468559932359
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1360 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1362,
+                        "location": [
+                            76.99999999999,
+                            -20.4944895695,
+                            -0.468559932359
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1362 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1364,
+                        "location": [
+                            76.99999999999,
+                            20.49279176512,
+                            -0.537191870601
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1364 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1371,
+                        "location": [
+                            176.0,
+                            -3.0616169978e-15,
+                            -12.5
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1371 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1374,
+                        "location": [
+                            176.0,
+                            -3.0616169978e-15,
+                            -12.5
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1374 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1380,
+                        "location": [
+                            98.0,
+                            -10.992777094,
+                            31.64489472204
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1380 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1381,
+                        "location": [
+                            98.0,
+                            -10.992777094,
+                            31.64489472204
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1381 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1388,
+                        "location": [
+                            176.0,
+                            -11.0567379954,
+                            -5.83000905805
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1388 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1391,
+                        "location": [
+                            176.0,
+                            -11.0567379954,
+                            -5.83000905805
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1391 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1392,
+                        "location": [
+                            97.99999999999,
+                            -29.3759256956,
+                            -16.1029003729
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1392 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1393,
+                        "location": [
+                            97.99999999999,
+                            -29.3759256956,
+                            -16.1029003729
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1393 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1397,
+                        "location": [
+                            115.9999999999,
+                            -6.64543752037,
+                            32.83412573151
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1397 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1402,
+                        "location": [
+                            97.99999999999,
+                            -22.4770117083,
+                            24.83997861559
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1402 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1403,
+                        "location": [
+                            97.99999999999,
+                            -22.4770117083,
+                            24.83997861559
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1403 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1406,
+                        "location": [
+                            97.99999999999,
+                            -22.4770117083,
+                            24.83997861559
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1406 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1407,
+                        "location": [
+                            77.5,
+                            14.05273276994,
+                            15.60486257356
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1407 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1408,
+                        "location": [
+                            77.5,
+                            14.05273276994,
+                            15.60486257356
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1408 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1410,
+                        "location": [
+                            77.5,
+                            14.05273276994,
+                            15.60486257356
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1410 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1412,
+                        "location": [
+                            176.0,
+                            8.248668174136,
+                            -9.39162540717
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1412 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1416,
+                        "location": [
+                            101.0273019148,
+                            31.6620519454,
+                            4.340110051604
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1416 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1424,
+                        "location": [
+                            114.9200306196,
+                            12.30766169235,
+                            30.18309088671
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1424 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1425,
+                        "location": [
+                            114.9200306196,
+                            12.30766169235,
+                            30.18309088671
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1425 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1428,
+                        "location": [
+                            78.79014566884,
+                            15.46316094951,
+                            12.12370454627
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1428 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1431,
+                        "location": [
+                            78.79014566884,
+                            15.46316094951,
+                            12.12370454627
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1431 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1433,
+                        "location": [
+                            98.5,
+                            21.0815630318,
+                            -26.6750408419
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1433 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1435,
+                        "location": [
+                            98.5,
+                            21.0815630318,
+                            -26.6750408419
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1435 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1440,
+                        "location": [
+                            46.8510094434,
+                            -7.50102986203,
+                            4.840241332173
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1440 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1441,
+                        "location": [
+                            46.8510094434,
+                            -7.50102986203,
+                            4.840241332173
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1441 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1447,
+                        "location": [
+                            115.0671617199,
+                            5.290601207057,
+                            32.61130912496
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1447 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1449,
+                        "location": [
+                            115.0671617199,
+                            5.290601207057,
+                            32.61130912496
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1449 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1451,
+                        "location": [
+                            99.25956634073,
+                            -6.8716986686,
+                            -31.0307891232
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1451 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1452,
+                        "location": [
+                            99.25956634073,
+                            -6.8716986686,
+                            -31.0307891232
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1452 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1456,
+                        "location": [
+                            116.0,
+                            30.39473186411,
+                            14.08564358503
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1456 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1459,
+                        "location": [
+                            115.4999999999,
+                            -2.24240267659,
+                            33.92590702393
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1459 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1463,
+                        "location": [
+                            32.0,
+                            5.717126663437,
+                            7.586556173811
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1463 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1464,
+                        "location": [
+                            32.0,
+                            5.717126663437,
+                            7.586556173811
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1464 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1468,
+                        "location": [
+                            115.4999999999,
+                            -13.319674147,
+                            -31.2822053409
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1468 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1469,
+                        "location": [
+                            115.4999999999,
+                            -13.319674147,
+                            -31.2822053409
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1469 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1474,
+                        "location": [
+                            176.0,
+                            -12.4097046193,
+                            -1.4967946197
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1474 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1475,
+                        "location": [
+                            176.0,
+                            -12.4097046193,
+                            -1.4967946197
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1475 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1479,
+                        "location": [
+                            112.9413111219,
+                            30.20211790374,
+                            0.1566719878017
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1479 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1482,
+                        "location": [
+                            30.28771290815,
+                            -4.3566587559,
+                            -7.55801864661
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1482 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1484,
+                        "location": [
+                            115.4999999999,
+                            -11.1261434655,
+                            32.12785603668
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1484 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1486,
+                        "location": [
+                            115.4999999999,
+                            -11.1261434655,
+                            32.12785603668
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1486 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1488,
+                        "location": [
+                            77.49999999999,
+                            -5.76498281364,
+                            20.19312885201
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1488 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1492,
+                        "location": [
+                            77.49999999999,
+                            -5.76498281364,
+                            20.19312885201
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1492 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1500,
+                        "location": [
+                            114.5068569082,
+                            -1.84348332738,
+                            -31.4697473336
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1500 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1501,
+                        "location": [
+                            176.0,
+                            4.392178492075,
+                            -11.7025235975
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1501 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1506,
+                        "location": [
+                            31.11627804703,
+                            -0.868141658545,
+                            8.603811002232
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1506 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1509,
+                        "location": [
+                            115.9999999999,
+                            18.97456124237,
+                            27.60808519448
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1509 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1511,
+                        "location": [
+                            115.9999999999,
+                            18.97456124237,
+                            27.60808519448
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1511 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1514,
+                        "location": [
+                            115.9999999999,
+                            18.97456124237,
+                            27.60808519448
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1514 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1523,
+                        "location": [
+                            66.49999999999,
+                            -12.5306999556,
+                            8.244554312363
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1523 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1524,
+                        "location": [
+                            66.49999999999,
+                            -12.5306999556,
+                            8.244554312363
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1524 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1527,
+                        "location": [
+                            66.49999999999,
+                            -12.5306999556,
+                            8.244554312363
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1527 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1535,
+                        "location": [
+                            175.5,
+                            -2.95108195851,
+                            12.66048670893
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1535 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1537,
+                        "location": [
+                            175.5,
+                            -2.95108195851,
+                            12.66048670893
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1537 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1546,
+                        "location": [
+                            115.4999999999,
+                            33.98121095137,
+                            1.125766421778
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1546 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1548,
+                        "location": [
+                            77.0,
+                            15.77164396965,
+                            -13.095629139
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1548 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1554,
+                        "location": [
+                            176.0,
+                            10.43220027194,
+                            6.88545480703
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1554 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1558,
+                        "location": [
+                            100.1159549496,
+                            18.72124411335,
+                            -27.0935381914
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1558 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1561,
+                        "location": [
+                            0.0,
+                            -8.92607385377,
+                            3.250656331892
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1561 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1565,
+                        "location": [
+                            77.49999999999,
+                            20.63351839097,
+                            3.905077507773
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1565 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1566,
+                        "location": [
+                            77.49999999999,
+                            20.63351839097,
+                            3.905077507773
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1566 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1569,
+                        "location": [
+                            98.5,
+                            24.44799135805,
+                            -23.6280880374
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1569 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1572,
+                        "location": [
+                            98.5,
+                            24.44799135805,
+                            -23.6280880374
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1572 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1576,
+                        "location": [
+                            77.49999999999,
+                            -18.81303245,
+                            -9.33073083571
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1576 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1581,
+                        "location": [
+                            77.49999999999,
+                            -18.81303245,
+                            -9.33073083571
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1581 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1582,
+                        "location": [
+                            66.5,
+                            -8.65352450924,
+                            -12.2518613404
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1582 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1586,
+                        "location": [
+                            66.5,
+                            -8.65352450924,
+                            -12.2518613404
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1586 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1593,
+                        "location": [
+                            114.757518777,
+                            22.52889909924,
+                            21.67979049194
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1593 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1595,
+                        "location": [
+                            114.757518777,
+                            22.52889909924,
+                            21.67979049194
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1595 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1598,
+                        "location": [
+                            97.99999999999,
+                            13.08803862682,
+                            -30.8373736831
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1598 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1609,
+                        "location": [
+                            32.0,
+                            1.720185245252,
+                            9.342603200899
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1609 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1610,
+                        "location": [
+                            32.0,
+                            1.720185245252,
+                            9.342603200899
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1610 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1617,
+                        "location": [
+                            97.99999999999,
+                            6.665129587437,
+                            32.83013507222
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1617 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1618,
+                        "location": [
+                            97.99999999999,
+                            6.665129587437,
+                            32.83013507222
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1618 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1622,
+                        "location": [
+                            67.34082678465,
+                            -1.373773497,
+                            -13.7251497723
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1622 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1627,
+                        "location": [
+                            115.4999999999,
+                            8.984464315024,
+                            -32.7913102762
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1627 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1630,
+                        "location": [
+                            115.4999999999,
+                            8.984464315024,
+                            -32.7913102762
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1630 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1632,
+                        "location": [
+                            175.5,
+                            7.443108927386,
+                            10.65791469564
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1632 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1643,
+                        "location": [
+                            115.4999999999,
+                            -29.8393961106,
+                            -16.2975310559
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1643 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1645,
+                        "location": [
+                            115.4999999999,
+                            -29.8393961106,
+                            -16.2975310559
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1645 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1647,
+                        "location": [
+                            0.0,
+                            8.481132576435,
+                            -4.27914697723
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1647 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1651,
+                        "location": [
+                            0.0,
+                            8.481132576435,
+                            -4.27914697723
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1651 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1652,
+                        "location": [
+                            175.5,
+                            10.84981620635,
+                            7.160778815698
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1652 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1655,
+                        "location": [
+                            78.81190277213,
+                            -7.38825956164,
+                            -18.2298764542
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1655 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1658,
+                        "location": [
+                            78.81190277213,
+                            -7.38825956164,
+                            -18.2298764542
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1658 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1662,
+                        "location": [
+                            98.5,
+                            -13.2769342361,
+                            -31.3003689597
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1662 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1663,
+                        "location": [
+                            98.5,
+                            -13.2769342361,
+                            -31.3003689597
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1663 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1667,
+                        "location": [
+                            66.5,
+                            -14.467203055,
+                            3.961370607719
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1667 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1670,
+                        "location": [
+                            66.5,
+                            -14.467203055,
+                            3.961370607719
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1670 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1672,
+                        "location": [
+                            78.35810890863,
+                            15.01218143456,
+                            -11.4261084996
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1672 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1676,
+                        "location": [
+                            79.05442593928,
+                            -15.1512418941,
+                            10.36069263376
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1676 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1677,
+                        "location": [
+                            79.05442593928,
+                            -15.1512418941,
+                            10.36069263376
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1677 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1682,
+                        "location": [
+                            98.5,
+                            -32.4742545704,
+                            10.07044882392
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1682 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1683,
+                        "location": [
+                            98.5,
+                            -32.4742545704,
+                            10.07044882392
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1683 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1684,
+                        "location": [
+                            69.56905073288,
+                            -3.12947589771,
+                            10.09391766074
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1684 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1685,
+                        "location": [
+                            69.56905073288,
+                            -3.12947589771,
+                            10.09391766074
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1685 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1687,
+                        "location": [
+                            67.08109592166,
+                            -12.5646256284,
+                            -3.51331250542
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1687 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1690,
+                        "location": [
+                            67.08109592166,
+                            -12.5646256284,
+                            -3.51331250542
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1690 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1692,
+                        "location": [
+                            98.5,
+                            -33.0732164674,
+                            -7.88370470475
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1692 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1693,
+                        "location": [
+                            98.5,
+                            -33.0732164674,
+                            -7.88370470475
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1693 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1694,
+                        "location": [
+                            98.5,
+                            -33.0732164674,
+                            -7.88370470475
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1694 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1697,
+                        "location": [
+                            0.5,
+                            8.927616170648,
+                            -4.50436250067
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1697 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1699,
+                        "location": [
+                            0.5,
+                            8.927616170648,
+                            -4.50436250067
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1699 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1700,
+                        "location": [
+                            0.5,
+                            8.927616170648,
+                            -4.50436250067
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1700 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1706,
+                        "location": [
+                            66.5,
+                            12.50526577531,
+                            8.283082372856
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1706 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1708,
+                        "location": [
+                            66.5,
+                            12.50526577531,
+                            8.283082372856
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1708 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1719,
+                        "location": [
+                            32.0,
+                            -2.64867149643,
+                            -9.12278408251
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1719 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1720,
+                        "location": [
+                            115.4999999999,
+                            -25.9405906877,
+                            21.97903232593
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1720 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1725,
+                        "location": [
+                            115.4999999999,
+                            -25.9405906877,
+                            21.97903232593
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1725 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1731,
+                        "location": [
+                            80.38847434268,
+                            6.492983945928,
+                            16.27475406095
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1731 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1733,
+                        "location": [
+                            80.38847434268,
+                            6.492983945928,
+                            16.27475406095
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1733 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1750,
+                        "location": [
+                            98.5,
+                            -33.8287142722,
+                            -3.40707383758
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1750 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1754,
+                        "location": [
+                            100.4688232023,
+                            31.65220548655,
+                            -8.6853314728
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1754 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1758,
+                        "location": [
+                            97.99999999999,
+                            -26.9684101364,
+                            -19.873322136
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1758 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1759,
+                        "location": [
+                            97.99999999999,
+                            -26.9684101364,
+                            -19.873322136
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1759 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1760,
+                        "location": [
+                            97.99999999999,
+                            -26.9684101364,
+                            -19.873322136
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1760 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1764,
+                        "location": [
+                            173.9546834171,
+                            -9.38334587274,
+                            -6.62203097564
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1764 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1766,
+                        "location": [
+                            173.9546834171,
+                            -9.38334587274,
+                            -6.62203097564
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1766 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1767,
+                        "location": [
+                            115.4999999999,
+                            -21.109302442,
+                            -26.6530944532
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1767 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1770,
+                        "location": [
+                            115.4999999999,
+                            -21.109302442,
+                            -26.6530944532
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1770 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1778,
+                        "location": [
+                            0.5,
+                            -9.36493261229,
+                            -3.50580852732
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1778 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1780,
+                        "location": [
+                            0.5,
+                            -9.36493261229,
+                            -3.50580852732
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1780 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1782,
+                        "location": [
+                            0.5,
+                            -9.36493261229,
+                            -3.50580852732
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1782 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1797,
+                        "location": [
+                            115.4999999999,
+                            19.25776393584,
+                            28.02014597037
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1797 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1798,
+                        "location": [
+                            115.4999999999,
+                            19.25776393584,
+                            28.02014597037
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1798 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1805,
+                        "location": [
+                            98.5,
+                            -33.9810329832,
+                            1.131125595807
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1805 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1809,
+                        "location": [
+                            98.5,
+                            -33.9810329832,
+                            1.131125595807
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1809 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1812,
+                        "location": [
+                            176.0,
+                            2.963535126318,
+                            12.14321810298
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1812 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1816,
+                        "location": [
+                            97.99999999999,
+                            -6.67722013454,
+                            32.82767881184
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1816 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1818,
+                        "location": [
+                            66.5,
+                            14.98477431056,
+                            -0.669947063366
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1818 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1819,
+                        "location": [
+                            66.5,
+                            14.98477431056,
+                            -0.669947063366
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1819 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1820,
+                        "location": [
+                            66.5,
+                            14.98477431056,
+                            -0.669947063366
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1820 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1831,
+                        "location": [
+                            66.49999999999,
+                            14.45750397534,
+                            3.99660183023
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1831 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1832,
+                        "location": [
+                            66.49999999999,
+                            14.45750397534,
+                            3.99660183023
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1832 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1840,
+                        "location": [
+                            67.16017433636,
+                            0.4667962736303,
+                            -12.7875918072
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1840 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1854,
+                        "location": [
+                            98.5,
+                            30.8356390736,
+                            14.32333865799
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1854 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1861,
+                        "location": [
+                            0.5,
+                            -2.85061231521,
+                            9.584707365724
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1861 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1862,
+                        "location": [
+                            0.5,
+                            -2.85061231521,
+                            9.584707365724
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1862 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1865,
+                        "location": [
+                            0.5,
+                            -2.85061231521,
+                            9.584707365724
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1865 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1867,
+                        "location": [
+                            76.99999999999,
+                            -20.1287098812,
+                            3.883678532334
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1867 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1871,
+                        "location": [
+                            76.99999999999,
+                            -5.62783358053,
+                            19.71212200454
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1871 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1872,
+                        "location": [
+                            98.5,
+                            -11.1568431682,
+                            32.11720839881
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1872 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1877,
+                        "location": [
+                            98.5,
+                            -11.1568431682,
+                            32.11720839881
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1877 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1903,
+                        "location": [
+                            49.93318554989,
+                            -3.29408902987,
+                            -5.21017123048
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1903 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1907,
+                        "location": [
+                            174.9660459756,
+                            -5.52218905326,
+                            -9.68841325099
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1907 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1911,
+                        "location": [
+                            174.9660459756,
+                            -5.52218905326,
+                            -9.68841325099
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1911 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1912,
+                        "location": [
+                            80.38847434268,
+                            6.492983945928,
+                            16.27475406095
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1912 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1913,
+                        "location": [
+                            80.38847434268,
+                            6.492983945928,
+                            16.27475406095
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1913 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1915,
+                        "location": [
+                            66.0,
+                            -8.36504761592,
+                            -11.8434131376
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1915 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1917,
+                        "location": [
+                            66.0,
+                            -8.36504761592,
+                            -11.8434131376
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1917 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1919,
+                        "location": [
+                            77.49999999999,
+                            19.3312903992,
+                            8.203184265482
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1919 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1924,
+                        "location": [
+                            77.49999999999,
+                            19.3312903992,
+                            8.203184265482
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1924 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1926,
+                        "location": [
+                            115.4999999999,
+                            31.72516326857,
+                            -12.227283092
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1926 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1929,
+                        "location": [
+                            115.4999999999,
+                            31.72516326857,
+                            -12.227283092
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1929 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1937,
+                        "location": [
+                            67.09161837055,
+                            -11.0754959306,
+                            8.396287261765
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1937 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1939,
+                        "location": [
+                            176.0,
+                            -10.1704156931,
+                            7.266587784287
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1939 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1941,
+                        "location": [
+                            176.0,
+                            -10.1704156931,
+                            7.266587784287
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1941 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1947,
+                        "location": [
+                            113.733348097,
+                            -29.9071617554,
+                            -13.5478434245
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1947 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1948,
+                        "location": [
+                            113.733348097,
+                            -29.9071617554,
+                            -13.5478434245
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1948 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1961,
+                        "location": [
+                            0.5,
+                            -6.69126718305,
+                            -7.43089985634
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1961 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1965,
+                        "location": [
+                            0.5,
+                            -6.69126718305,
+                            -7.43089985634
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1965 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1966,
+                        "location": [
+                            46.78150288893,
+                            8.53109064365,
+                            -3.1026018602
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1966 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1967,
+                        "location": [
+                            46.78150288893,
+                            8.53109064365,
+                            -3.1026018602
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1967 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1978,
+                        "location": [
+                            76.99999999999,
+                            -12.6480436652,
+                            -16.1328012354
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1978 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1981,
+                        "location": [
+                            98.5,
+                            -33.5271793531,
+                            5.649637260925
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1981 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 1999,
+                        "location": [
+                            116.0,
+                            20.7596892244,
+                            -26.2921224098
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 1999 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2002,
+                        "location": [
+                            116.0,
+                            20.7596892244,
+                            -26.2921224098
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2002 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2011,
+                        "location": [
+                            97.99999999999,
+                            33.48078253293,
+                            1.130282791412
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2011 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2012,
+                        "location": [
+                            97.99999999999,
+                            33.48078253293,
+                            1.130282791412
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2012 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2013,
+                        "location": [
+                            97.99999999999,
+                            33.48078253293,
+                            1.130282791412
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2013 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2016,
+                        "location": [
+                            113.5082400607,
+                            -12.6025416734,
+                            29.88777238127
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2016 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2023,
+                        "location": [
+                            31.43123140426,
+                            8.453798380956,
+                            -2.07661687916
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2023 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2024,
+                        "location": [
+                            97.99999999999,
+                            15.1026742235,
+                            29.90233386722
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2024 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2025,
+                        "location": [
+                            97.99999999999,
+                            15.1026742235,
+                            29.90233386722
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2025 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2032,
+                        "location": [
+                            30.51877314287,
+                            6.592056228966,
+                            -5.75482494084
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2032 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2035,
+                        "location": [
+                            97.99999999999,
+                            -33.4813119114,
+                            1.114491353724
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2035 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2039,
+                        "location": [
+                            77.49999999999,
+                            -12.9565517678,
+                            -16.5263040122
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2039 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2041,
+                        "location": [
+                            77.49999999999,
+                            -12.9565517678,
+                            -16.5263040122
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2041 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2042,
+                        "location": [
+                            79.34386393444,
+                            -18.7644520088,
+                            6.259333365927
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2042 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2045,
+                        "location": [
+                            79.34386393444,
+                            -18.7644520088,
+                            6.259333365927
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2045 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2046,
+                        "location": [
+                            79.34386393444,
+                            -18.7644520088,
+                            6.259333365927
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2046 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2053,
+                        "location": [
+                            76.99999999999,
+                            -16.4025737372,
+                            12.29618767437
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2053 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2055,
+                        "location": [
+                            76.99999999999,
+                            -16.4025737372,
+                            12.29618767437
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2055 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2066,
+                        "location": [
+                            115.0158051392,
+                            -19.9052144915,
+                            24.77956236733
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2066 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2087,
+                        "location": [
+                            46.55651800916,
+                            -8.81015089704,
+                            0.9537777922584
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2087 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2088,
+                        "location": [
+                            46.55651800916,
+                            -8.81015089704,
+                            0.9537777922584
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2088 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2097,
+                        "location": [
+                            98.5,
+                            -17.3297628159,
+                            -29.2518267492
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2097 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2099,
+                        "location": [
+                            98.5,
+                            -17.3297628159,
+                            -29.2518267492
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2099 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2114,
+                        "location": [
+                            77.5,
+                            18.73640820522,
+                            -9.48361685435
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2114 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2132,
+                        "location": [
+                            46.95583233434,
+                            9.040397319236,
+                            0.7668240047598
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2132 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2133,
+                        "location": [
+                            46.95583233434,
+                            9.040397319236,
+                            0.7668240047598
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2133 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2135,
+                        "location": [
+                            32.0,
+                            9.5,
+                            -2.3268289183e-15
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2135 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2138,
+                        "location": [
+                            172.5407411833,
+                            -7.78307088019,
+                            4.955074606771
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2138 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2139,
+                        "location": [
+                            172.5407411833,
+                            -7.78307088019,
+                            4.955074606771
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2139 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2142,
+                        "location": [
+                            77.49999999999,
+                            20.99264909663,
+                            -0.550388139783
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2142 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2143,
+                        "location": [
+                            77.49999999999,
+                            20.99264909663,
+                            -0.550388139783
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2143 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2144,
+                        "location": [
+                            77.49999999999,
+                            20.99264909663,
+                            -0.550388139783
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2144 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2168,
+                        "location": [
+                            76.99999999999,
+                            0.0,
+                            -20.5
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2168 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2173,
+                        "location": [
+                            175.5,
+                            12.69670983868,
+                            2.790088813798
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2173 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2178,
+                        "location": [
+                            176.0,
+                            12.20846081876,
+                            2.682792088101
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2178 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2186,
+                        "location": [
+                            115.4999999999,
+                            29.81232910369,
+                            -16.3469673061
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2186 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2188,
+                        "location": [
+                            68.8606777052,
+                            12.47341475435,
+                            -0.685946245289
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2188 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2190,
+                        "location": [
+                            68.8606777052,
+                            12.47341475435,
+                            -0.685946245289
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2190 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2192,
+                        "location": [
+                            68.8606777052,
+                            12.47341475435,
+                            -0.685946245289
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2192 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2201,
+                        "location": [
+                            0.0,
+                            8.455016669421,
+                            4.330524746265
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2201 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2203,
+                        "location": [
+                            0.0,
+                            8.455016669421,
+                            4.330524746265
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2203 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2204,
+                        "location": [
+                            0.0,
+                            8.455016669421,
+                            4.330524746265
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2204 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2206,
+                        "location": [
+                            97.99999999999,
+                            25.57505688643,
+                            21.63697510271
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2206 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2208,
+                        "location": [
+                            97.99999999999,
+                            25.57505688643,
+                            21.63697510271
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2208 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2210,
+                        "location": [
+                            173.4586300274,
+                            2.292889201473,
+                            -11.8217675195
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2210 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2219,
+                        "location": [
+                            31.28015071172,
+                            -8.37799235684,
+                            0.3970774739203
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2219 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2222,
+                        "location": [
+                            175.5,
+                            4.567887758921,
+                            -12.1706785954
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2222 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2241,
+                        "location": [
+                            79.54039609023,
+                            20.08679548708,
+                            -2.6999048573
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2241 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2243,
+                        "location": [
+                            79.54039609023,
+                            20.08679548708,
+                            -2.6999048573
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2243 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2259,
+                        "location": [
+                            173.9880120819,
+                            10.07152661578,
+                            -6.67301980355
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2259 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2262,
+                        "location": [
+                            98.62620254875,
+                            31.11820861813,
+                            -5.42427422725
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2262 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2271,
+                        "location": [
+                            115.4999999999,
+                            -33.0839992123,
+                            -7.83833599115
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2271 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2277,
+                        "location": [
+                            112.2257914235,
+                            -26.7359997538,
+                            12.61841045085
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2277 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2278,
+                        "location": [
+                            112.2257914235,
+                            -26.7359997538,
+                            12.61841045085
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2278 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2290,
+                        "location": [
+                            46.5,
+                            4.649963804693,
+                            -8.85267909711
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2290 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2291,
+                        "location": [
+                            46.5,
+                            4.649963804693,
+                            -8.85267909711
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2291 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2299,
+                        "location": [
+                            115.0157720845,
+                            7.811432240331,
+                            -30.3359188154
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2299 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2303,
+                        "location": [
+                            98.5,
+                            8.990593233932,
+                            -32.7896305795
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2303 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2304,
+                        "location": [
+                            98.5,
+                            8.990593233932,
+                            -32.7896305795
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2304 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2312,
+                        "location": [
+                            98.5442496055,
+                            -2.30311959438,
+                            -31.7401424861
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2312 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2315,
+                        "location": [
+                            98.5442496055,
+                            -2.30311959438,
+                            -31.7401424861
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2315 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2330,
+                        "location": [
+                            47.27921015959,
+                            -5.79287089238,
+                            -6.7947504882
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2330 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2331,
+                        "location": [
+                            47.27921015959,
+                            -5.79287089238,
+                            -6.7947504882
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2331 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2359,
+                        "location": [
+                            98.5,
+                            29.82171196678,
+                            -16.3298519162
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2359 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2362,
+                        "location": [
+                            46.93710766097,
+                            -4.80498862254,
+                            7.523558484927
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2362 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2371,
+                        "location": [
+                            98.75497522108,
+                            0.7457543823858,
+                            -31.419837715
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2371 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2372,
+                        "location": [
+                            98.75497522108,
+                            0.7457543823858,
+                            -31.419837715
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2372 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2373,
+                        "location": [
+                            98.75497522108,
+                            0.7457543823858,
+                            -31.419837715
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2373 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2382,
+                        "location": [
+                            97.99999999999,
+                            -6.67722013454,
+                            32.82767881184
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2382 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2384,
+                        "location": [
+                            115.5,
+                            4.533036201506,
+                            -33.6963605102
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2384 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2401,
+                        "location": [
+                            176.0,
+                            12.3923092801,
+                            -1.63443979136
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2401 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2404,
+                        "location": [
+                            176.0,
+                            12.3923092801,
+                            -1.63443979136
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2404 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2425,
+                        "location": [
+                            32.0,
+                            8.500047808587,
+                            4.24144722666
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2425 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2426,
+                        "location": [
+                            32.0,
+                            8.500047808587,
+                            4.24144722666
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2426 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2427,
+                        "location": [
+                            32.0,
+                            8.500047808587,
+                            4.24144722666
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2427 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2457,
+                        "location": [
+                            78.72171391015,
+                            10.35753621661,
+                            -17.3781196008
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2457 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2467,
+                        "location": [
+                            47.04666619856,
+                            7.649180743279,
+                            4.794287813666
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2467 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2468,
+                        "location": [
+                            47.04666619856,
+                            7.649180743279,
+                            4.794287813666
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2468 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2513,
+                        "location": [
+                            98.5,
+                            -22.8124949243,
+                            25.21071965204
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2513 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2514,
+                        "location": [
+                            98.5,
+                            -22.8124949243,
+                            25.21071965204
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2514 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2517,
+                        "location": [
+                            76.99999999999,
+                            -20.4944895695,
+                            -0.468559932359
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2517 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2533,
+                        "location": [
+                            4.066318011403,
+                            -1.78976801224,
+                            5.383930032617
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2533 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2596,
+                        "location": [
+                            100.1165461441,
+                            16.00705436754,
+                            -29.1728806077
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2596 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2612,
+                        "location": [
+                            113.733348097,
+                            -29.9071617554,
+                            -13.5478434245
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2612 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2613,
+                        "location": [
+                            113.733348097,
+                            -29.9071617554,
+                            -13.5478434245
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2613 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2623,
+                        "location": [
+                            32.0,
+                            -2.64867149643,
+                            -9.12278408251
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2623 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2645,
+                        "location": [
+                            31.5,
+                            -2.99583531062,
+                            9.540375292383
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2645 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2687,
+                        "location": [
+                            98.5,
+                            31.7328352971,
+                            -12.2073630962
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2687 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2689,
+                        "location": [
+                            98.5,
+                            31.7328352971,
+                            -12.2073630962
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2689 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2697,
+                        "location": [
+                            32.0,
+                            0.35858633215,
+                            -9.49274029829
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2697 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2711,
+                        "location": [
+                            111.2251148028,
+                            -28.5960004347,
+                            6.312478694847
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2711 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2712,
+                        "location": [
+                            111.2251148028,
+                            -28.5960004347,
+                            6.312478694847
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2712 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2733,
+                        "location": [
+                            68.55405053841,
+                            6.902851904053,
+                            -8.70652113114
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2733 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2734,
+                        "location": [
+                            68.55405053841,
+                            6.902851904053,
+                            -8.70652113114
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2734 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2737,
+                        "location": [
+                            68.55405053841,
+                            6.902851904053,
+                            -8.70652113114
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2737 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2745,
+                        "location": [
+                            31.51507535586,
+                            -7.31451063436,
+                            -4.70694497698
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2745 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2747,
+                        "location": [
+                            31.51507535586,
+                            -7.31451063436,
+                            -4.70694497698
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2747 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2754,
+                        "location": [
+                            98.5,
+                            -25.9678161325,
+                            21.94685495413
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2754 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2755,
+                        "location": [
+                            98.5,
+                            -25.9678161325,
+                            21.94685495413
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2755 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2758,
+                        "location": [
+                            0.6642395672704,
+                            1.551383947014,
+                            7.161542006229
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2758 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2759,
+                        "location": [
+                            0.6642395672704,
+                            1.551383947014,
+                            7.161542006229
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2759 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2793,
+                        "location": [
+                            101.6182715265,
+                            27.12378453242,
+                            -11.1730123231
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2793 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2795,
+                        "location": [
+                            101.6182715265,
+                            27.12378453242,
+                            -11.1730123231
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2795 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2801,
+                        "location": [
+                            32.0,
+                            5.552328143514,
+                            -7.70795003125
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2801 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2824,
+                        "location": [
+                            76.99999999999,
+                            18.29027700236,
+                            -9.2577562839
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2824 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2829,
+                        "location": [
+                            32.0,
+                            -6.38100819419,
+                            -7.03762250442
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2829 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2843,
+                        "location": [
+                            170.9433142314,
+                            10.97221678955,
+                            -6.97212010245
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2843 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2857,
+                        "location": [
+                            115.4999999999,
+                            -32.4620917261,
+                            10.10958135329
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2857 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 2930,
+                        "location": [
+                            97.99999999999,
+                            -6.67722013454,
+                            32.82767881184
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 2930 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3011,
+                        "location": [
+                            0.0,
+                            1.651908905713,
+                            9.354960127708
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3011 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3012,
+                        "location": [
+                            0.0,
+                            1.651908905713,
+                            9.354960127708
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3012 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3014,
+                        "location": [
+                            0.0,
+                            1.651908905713,
+                            9.354960127708
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3014 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3040,
+                        "location": [
+                            115.9999999999,
+                            0.9981518439473,
+                            29.10062569785
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3040 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3041,
+                        "location": [
+                            115.9999999999,
+                            0.9981518439473,
+                            29.10062569785
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3041 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3091,
+                        "location": [
+                            66.0,
+                            4.41574117568,
+                            -13.8109287943
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3091 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3093,
+                        "location": [
+                            78.79594878723,
+                            8.269507444933,
+                            -18.7387089885
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3093 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3094,
+                        "location": [
+                            78.79594878723,
+                            8.269507444933,
+                            -18.7387089885
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3094 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3095,
+                        "location": [
+                            78.79594878723,
+                            8.269507444933,
+                            -18.7387089885
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3095 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3119,
+                        "location": [
+                            103.6801200846,
+                            9.254794398813,
+                            -32.7161853007
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3119 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3139,
+                        "location": [
+                            46.0,
+                            2.831197648394,
+                            9.068110603827
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3139 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3140,
+                        "location": [
+                            46.0,
+                            2.831197648394,
+                            9.068110603827
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3140 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3193,
+                        "location": [
+                            173.8805650316,
+                            11.49767753949,
+                            -3.79457224161
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3193 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3244,
+                        "location": [
+                            31.53206141341,
+                            -5.81999806084,
+                            -6.50584624889
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3244 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3384,
+                        "location": [
+                            46.5,
+                            -8.28158016034,
+                            -5.60417349485
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3384 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    },
+                    {
+                        "entityID": 3385,
+                        "location": [
+                            46.5,
+                            -8.28158016034,
+                            -5.60417349485
+                        ],
+                        "message": "WARNING G3015: TET ELEMENT 3385 HAS AN INTERIOR ANGLE LESS THAN 10.0"
+                    }
+                ],
+                "type": "Warning"
+            }
+        ]
+    }
+}
